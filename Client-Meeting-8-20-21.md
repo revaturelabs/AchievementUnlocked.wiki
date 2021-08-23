@@ -12,7 +12,7 @@
 
 ## Should the certification object contain a picklist of the selected certification so a single object can handle all cert types?
 - We should use record types rather than a picklist because different certifications have different values
-- We should have a **Junction Object** between **Associates** and their **Certifications **that contains scores and similar fields
+- We should have a **Junction Object** between **Associates** and their **Certifications** that contains scores and similar fields
 - Picklist for data?
 
 ## A single Associate can have multiple certifications, if class was a record type, certification type, or single certification object would it need multiple Associates? i.e. Cert Status based on Associate
