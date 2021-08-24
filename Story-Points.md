@@ -1,5 +1,8 @@
-## Maximum of 68 hours<br/>
+## Maximum of 100 hours<br/>
 ### Initialize an org with Objects and Fields - 1-2 hours
+### Package Based Development - 4-6 hours
+- Create package - possibly multiple
+- Define what's in each package
 ### Security - Roles and Hierarchies, Profiles - 1-2 hours
 ### Process Automation - 2-3 hours
 - When voucher assigned to an associate an email should be sent to them
@@ -20,7 +23,7 @@
 ### Staging View Sorting/filtering - 3-5 hours
 - Sort by First, Last Name, Certification, Associate Status, Certification Status
 - Filter by Associate Status, Certification, Certification Status
-### Data Visualization - 4-8 hours
+### Data Visualization - 12-24 hours
 - Cohort by cohort basis
 - Global version showcases all 
 - Filter records based on months, years, curricula, and "other factors"
@@ -43,5 +46,10 @@
 - Trainer perspective of vouchers assigned
 ### Mock Data Creation - 2-3 hours
 - Create realistic mock data to be tested throughout the org
-### Slide Deck Creation - 2-3 hours
-### Presentation Practice - 2-4 hours
+### Testing - 6-10 hours
+- Single
+- Bulk
+- Positive/Negative
+- 75% closer to 100% is better
+### Slide Deck Creation - 3-5 hours
+### Presentation Practice - 12 hours
