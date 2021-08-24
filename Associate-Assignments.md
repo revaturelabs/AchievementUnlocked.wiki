@@ -3,9 +3,6 @@
 ## Documentation
 * Richard 'Jerry' Laughter
 
-## Github Master
-
-
 ## Scrum Master
 * Dominic Romanello
 
