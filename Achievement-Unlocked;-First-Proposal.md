@@ -26,7 +26,9 @@
 			these could be used over time to determine correlations between failure and training and help improve the training program
 
 * Cohort View
+
 ![view image](/revaturelabs/AchievementUnlocked/blob/main/images/wiki-images/cohort View.png)
+
 	* list of associates that belong to a cohort
 	* Status - (training, staging, selected, released)
 		* proposal: select should have a by whom requirement, released should have a release reason requirement
