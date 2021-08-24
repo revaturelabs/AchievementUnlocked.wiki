@@ -1,6 +1,18 @@
 ### Custom Field List
 * Assignment - Master-Detail(Assignment)
-* Score - Rollup(Categories)
+* Status - Picklist [Not Taken, Passed, Failed]
+* Configuration and Setup - Percent
+* Data and Analytics Management - Percent
+* Object Manager and Lightning App Builder - Percent
+* Productivity and Collaboration - Percent
+* Sales and Marketing Applications - Percent
+* Service and Support Applications - Percent
+* Workflow/Process Automation - Percent
+* Salesforce Fundamentals - Percent
+* Data Modeling and Management - Percent
+* Process Automation and Logic - Percent
+* User Interface - Percent
+* Testing, Debugging and Deployment - Percent
 
 ### Purpose
 * Tracks the score of each attempt
