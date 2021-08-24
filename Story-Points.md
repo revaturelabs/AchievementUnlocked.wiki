@@ -1,6 +1,6 @@
 ## Maximum of 100 hours<br/>
-### Initialize an org with Objects and Fields - 1-2 hours
 ### Security - Roles and Hierarchies, Profiles - 1-2 hours
+### Initialize an org with Objects and Fields - 1-2 hours
 ### Package Based Development - 4-6 hours
 - Create package - possibly multiple
 - Define what's in each package
