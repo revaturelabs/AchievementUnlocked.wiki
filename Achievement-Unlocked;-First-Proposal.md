@@ -11,7 +11,7 @@
 ### [Categories](/revaturelabs/AchievementUnlocked/wiki/Categories-(Custom-Object))
 
 ## ERD:
-![ERD image](/revaturelabs/AchievementUnlocked/blob/main/images/wiki-images/ERD%20v4.png)
+![ERD image](/revaturelabs/AchievementUnlocked/blob/main/images/wiki-images/ERD%20v5.png)
 
 ## Role Hierarchy
 * Supervisor
