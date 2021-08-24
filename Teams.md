@@ -12,6 +12,7 @@
 * Nouh Anies
 
 ### Experience Site Team
+* Operation Time Zone: Eastern Time
 * Blake Prescott - Team Lead
 * Dominic Romanello
 * Jawad Chowdhury
