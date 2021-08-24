@@ -22,7 +22,15 @@ A single object per certification, this contains all the information about a spe
     * Comma Separated Values of how many days between each attempt, example ADM: 1, 14, 30
 
 * Categories - TextArea
-    * CSV, categories and weights for the test, example ADM: "Configuration and Setup,.2;Data and Analytics Management,.1"
+    * CSV, categories and weights for the test, example ADM: 
+        "Configuration and Setup,.2;Data and Analytics Management,.1"
+        apex code can transform this into a map for use on the front end
+        List<String> categoryStrings = categories.split(';');
+        Map<String, Double> finalCategories = new Map<String, Double>();
+        for(String curString: categoryString){ 
+            String curCat = curString.split(',');
+            finalCategories.put(curCat[0], double.valueof(curCat[1]);
+        }
 
 * Practice Site - URL
     * The URL of the site which the practice exam takes place on
