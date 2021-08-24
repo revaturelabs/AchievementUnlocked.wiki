@@ -2,10 +2,22 @@
 * Voucher Code - Text
 * Voucher Type - Picklist [Practice, Certification]
 * Status - Picklist [Unused, Delivered, Pending, Used]
-* Certification - Master-Detail (Certification)
 * Assigned To - Lookup (Associate)
 * Expiration Date - Date
-    * current date + 1 year
+* Configuration and Setup - Percent
+* Data and Analytics Management - Percent
+* Object Manager and Lightning App Builder - Percent
+* Productivity and Collaboration - Percent
+* Sales and Marketing Applications - Percent
+* Service and Support Applications - Percent
+* Workflow/Process Automation - Percent
+* Salesforce Fundamentals - Percent
+* Data Modeling and Management - Percent
+* Process Automation and Logic - Percent
+* User Interface - Percent
+* Testing, Debugging and Deployment - Percent
+
+
 
 
 ### Purpose
