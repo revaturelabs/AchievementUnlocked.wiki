@@ -2,36 +2,51 @@
 - Was working on Trailheads on Lightning Web Components
 - Studied for PD1, did individual section exams
 - Went through the wiki, tried to understand exactly what we need to do
+- No roadblocks
 ## Jerry
 - Created a basic structure (wireframe) that we can follow
 - Finished with first draft of proposal
 - Worked on an ERD, will need more objects and associate's input
+- No roadblocks
 ## Jawad
 - Mainly worked on ADM studying yesterday
 - Paid attention to what was going on yesterday, so he was up to date
 - Wants to get through the logical stuff today
+- No roadblocks
 ## Evan
 - Studied for PD1 a bit
 - Did some aura component exercises and Trailheads
 - Studied some lightning web components to prepare for this week
 - Was digesting stuff on the Wiki
 - Over the weekend focused on the Randstad interview
+- No roadblocks
 ## Milan
 - Studied for PD1
 - Went over the issues that were posted in the backlog to get a grasp on what he wanted
+- No roadblocks
 ## Dominic
 - Worked on studying for PD1
 - Went through the wiki and added a couple links in there, and added notes from the client meeting Friday
 - Went through the issues in the backlog to see what we needed to do and get a better understanding of the requirements
 - Worked with Jerry and Zack to discuss the project, requirements, and individual aspects of the project to plan better for when all members are in involved
+- No roadblocks
 ## Carlo
 - 
 ## Zack
-- 
+- Studying for PD1
+- Preparing for the presentation with Randstad
+- did 1 pager
+- No roadblocks
 ## Rafael
--
+- Worked on PD1
+- Worked on presentation
+- No roadblocks
 ## Greg
-- 
+- Got ready for the presentation for Randstad
+- Made 1 pager
+- Studied for PD1
+- Did some trailheads on lightning components
+- No roadblocks
 ## Joseph
 - 
 ## Jacob
