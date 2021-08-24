@@ -8,7 +8,7 @@
 * Current Status - Picklist [Training, Staging, Selected, Released]
 * Release Reason - TextArea
 * Selected By - Text / Lookup (Account)
-*Password - Hidden Text
+* Password - Hidden Text
 ### Purpose
 Tracking the associates progress through the program, related Assignment list provides a means of processing their current overall status within the system
 
