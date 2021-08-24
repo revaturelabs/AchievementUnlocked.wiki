@@ -30,8 +30,6 @@
 - Went through the issues in the backlog to see what we needed to do and get a better understanding of the requirements
 - Worked with Jerry and Zack to discuss the project, requirements, and individual aspects of the project to plan better for when all members are in involved
 - No roadblocks
-## Carlo
-- 
 ## Zack
 - Studying for PD1
 - Preparing for the presentation with Randstad
@@ -47,9 +45,21 @@
 - Studied for PD1
 - Did some trailheads on lightning components
 - No roadblocks
+## Carlo
+- Focused on P2 and the presentation
+- Didn't have much time to catch up on P3
+- Plans on going into the wiki to get a better idea of the data model and in particular D3 JavaScript
+- Will get a better understanding of the specifics
+- No roadblocks
 ## Joseph
-- 
+- Familiarizing himself with the wiki and trying to figure out the flow and focus 
+- No roadblocks
 ## Jacob
-- 
+- Focused on p2 presentation; happy with that
+- Catch up on the wiki soon
+- Has JavaScript experience if needed; familiar with node
+- No roadblocks
 ## Blake
-- 
+- Focused on p2 to make sure the presentation went well
+- Plans on going through the wiki and design docs to catch up
+- No roadblocks, jumped into a moving car
