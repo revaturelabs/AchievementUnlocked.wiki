@@ -2,9 +2,9 @@
 
 ### Purpose
 The user object will be used both for instructors and for associates, utilizing the Role Hierarchy as shown below:
-* [Supervisor](#supervisor)
-    * [Instructor](#instructor)
-        * [Associate](#associate)
+* supervisor
+    * instructor
+        * [Associate](/revaturelabs/AchievementUnlocked/wiki/Associate-(Custom-Object))
 
 ### Structure
 
