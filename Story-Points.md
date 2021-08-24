@@ -2,16 +2,21 @@
 ### Security - Roles and Hierarchies, Profiles - 1-2 hours
 ### Process Automation - 2-3 hours
 - When voucher assigned to an associate an email should be sent to them
-- 
-### Initial Cohort View - 2-3 hours
+- Trigger/Validation rule for attempts
+- Scheduled trigger flow where voucher is assigned and date is scheduled, past a certain date they should get an email to update their status or attempt
+- Approval process - when an associate passes a cert, the trainer goes to check to see that they actually passed then set associate's cert status as passed
+- Validation rule for at least 1 category on a certification?
+- Flow that sends associate an email and calendar with a reminder for upcoming certification attempt
+- Something to ensure that all the categories add up to 100% - is rational or is complete field gets updated
+### Initial Cohort View - 3-5 hours
 - See each associates status, name, voucher, certification status, and attempts
-### Cohort View Sorting/Filtering - 3-4 hours
+### Cohort View Sorting/Filtering - 3-5 hours
 - Sort by First, Last Name, Certification, Associate Status, Certification Status
 - Filter by Associate Status, Certification, Certification Status
-### Initial Staging View - 2-3 hours
+### Initial Staging View - 3-5 hours
 - See all associates and their name, status, voucher, certification status, and attempts
 - Default page showing all associates in staging
-### Staging View Sorting/filtering - 3-4 hours
+### Staging View Sorting/filtering - 3-5 hours
 - Sort by First, Last Name, Certification, Associate Status, Certification Status
 - Filter by Associate Status, Certification, Certification Status
 ### Data Visualization - 4-8 hours
@@ -40,4 +45,4 @@
 ### Slide Deck Creation - 2-3 hours
 ### Presentation Practice - 2-4 hours
 
-Maximum of 64 hours
+Maximum of 68 hours
