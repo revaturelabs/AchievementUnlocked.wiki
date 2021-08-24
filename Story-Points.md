@@ -1,3 +1,4 @@
+##Maximum of 68 hours<br/>
 ### Initialize an org with Objects and Fields - 1-2 hours
 ### Security - Roles and Hierarchies, Profiles - 1-2 hours
 ### Process Automation - 2-3 hours
@@ -44,5 +45,3 @@
 - Create realistic mock data to be tested throughout the org
 ### Slide Deck Creation - 2-3 hours
 ### Presentation Practice - 2-4 hours
-
-Maximum of 68 hours
