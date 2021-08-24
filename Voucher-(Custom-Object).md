@@ -4,6 +4,7 @@
 * Status - Picklist [Unused, Delivered, Pending, Used]
 * Assigned To - Lookup (Associate)
 * Expiration Date - Date
+* Due Date - Date
 * Cert Type - Picklist [ADM, PD1]
 
 
