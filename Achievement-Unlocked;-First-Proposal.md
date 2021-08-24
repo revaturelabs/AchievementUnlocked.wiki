@@ -9,6 +9,9 @@
 ### Certification
 ### Attempts
 
+## ERD:
+![ERD image](/revaturelabs/AchievementUnlocked/blob/main/images/wiki-images/ERD%20v1.png)
+
 ## Role Hierarchy (unfinished):
 * Supervisor
 	* Instructor
