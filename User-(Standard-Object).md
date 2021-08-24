@@ -27,6 +27,7 @@ The user object will be used both for instructors and for associates, utilizing 
         * Status - Read/Edit
         * Certification - Read/Edit
         * Assigned To - Read/Edit
+        * Due Date - Read/Edit
         * Expiration Date - Read
 
     * Associate - Create/Read/Edit/Delete
@@ -67,6 +68,7 @@ The user object will be used both for instructors and for associates, utilizing 
         * Status - Read/Edit
         * Certification - Read/Edit
         * Assigned To - Read/Edit
+        * Due Date - Read/Edit
         * Expiration Date - Read
 
     * Associate - Create/Read/Edit/Delete
@@ -107,6 +109,7 @@ The user object will be used both for instructors and for associates, utilizing 
         * Status - Read/Edit
         * Certification - Read/Edit
         * Assigned To - Read/Edit
+        * Due Date - Read/Edit
         * Expiration Date - Read
 
     * Associate - Create/Read/Edit/Delete
@@ -148,6 +151,7 @@ The associate will be the trainee
         * Status - Read
         * Certification - Read
         * Assigned To - Read
+        * Due Date - Read/Edit
         * Expiration Date - Read
 
     * Associate - Create/Read/Edit/Delete
