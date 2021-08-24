@@ -6,6 +6,9 @@
 * Tracks the score of each attempt
 
 ### Record Types
+* Actual Exam
+* Practice Exam
+
 
 ### Page Layouts
 
