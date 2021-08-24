@@ -4,6 +4,9 @@
 * Status - Picklist [Unused, Delivered, Pending, Used]
 * Certification - Master-Detail (Certification)
 * Assigned To - Lookup (Associate)
+* Expiration Date - Date
+    * current date + 1 year
+
 
 ### Purpose
 Contains and coordinates the assignment information
