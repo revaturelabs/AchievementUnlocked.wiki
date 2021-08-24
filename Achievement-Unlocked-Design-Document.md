@@ -2,13 +2,10 @@
 ### [User](/revaturelabs/AchievementUnlocked/wiki/User-(Standard-Object))
 
 ## Custom Objects:
-### [Program](/revaturelabs/AchievementUnlocked/wiki/Program-(Custom-Object))
 ### [Cohort](/revaturelabs/AchievementUnlocked/wiki/Cohort-(Custom-Object))
 ### [Associate](/revaturelabs/AchievementUnlocked/wiki/Associate-(Custom-Object))
-### [Assignment](/revaturelabs/AchievementUnlocked/wiki/Assignment-(Custom-Object))
-### [Certification](/revaturelabs/AchievementUnlocked/wiki/Certification-(Custom-Object))
+### [Voucher](/revaturelabs/AchievementUnlocked/wiki/Assignment-(Custom-Object))
 ### [Attempts](/revaturelabs/AchievementUnlocked/wiki/Attempt-(Custom-Object))
-### [Categories](/revaturelabs/AchievementUnlocked/wiki/Categories-(Custom-Object))
 
 ## ERD:
 ![ERD image](/revaturelabs/AchievementUnlocked/blob/main/images/wiki-images/ERD%20v7.png)
