@@ -2,6 +2,7 @@
 ### Security - Roles and Hierarchies, Profiles - 1-2 hours
 ### Process Automation - 2-3 hours
 - When voucher assigned to an associate an email should be sent to them
+- 
 ### Initial Cohort View - 2-3 hours
 - See each associates status, name, voucher, certification status, and attempts
 ### Cohort View Sorting/Filtering - 3-4 hours
@@ -38,3 +39,5 @@
 - Create realistic mock data to be tested throughout the org
 ### Slide Deck Creation - 2-3 hours
 ### Presentation Practice - 2-4 hours
+
+Maximum of 64 hours
