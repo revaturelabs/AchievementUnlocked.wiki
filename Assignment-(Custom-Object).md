@@ -22,5 +22,5 @@ there will be a practice assignment and a certification assignment, they will us
 ### List Views
 
 ### Assignment Creation Form
-[Creation form](/revaturelabs/AchievementUnlocked/blob/main/images/wiki-images/Assignment%20Creation%20Form.png)
+![Creation form](/revaturelabs/AchievementUnlocked/blob/main/images/wiki-images/Assignment%20Creation%20Form.png)
 
