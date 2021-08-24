@@ -7,7 +7,7 @@
 ### [Associate](/revaturelabs/AchievementUnlocked/wiki/Associate-(Custom-Object))
 ### [Assignment](/revaturelabs/AchievementUnlocked/wiki/Assignment-(Custom-Object))
 ### [Certification](/revaturelabs/AchievementUnlocked/wiki/Certification-(Custom-Object))
-### [Attempts](/revaturelabs/AchievementUnlocked/wiki/Attempts-(Custom-Object))
+### [Attempts](/revaturelabs/AchievementUnlocked/wiki/Attempt-(Custom-Object))
 ### [Categories](/revaturelabs/AchievementUnlocked/wiki/Categories-(Custom-Object))
 
 ## ERD:
