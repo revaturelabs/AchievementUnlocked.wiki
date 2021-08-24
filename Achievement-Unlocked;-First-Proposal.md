@@ -10,7 +10,7 @@
 ### Attempts
 
 ## ERD:
-![ERD image](/revaturelabs/AchievementUnlocked/blob/main/images/wiki-images/ERD%20v1.png)
+![ERD image](/revaturelabs/AchievementUnlocked/blob/main/images/wiki-images/ERD%20v3.png)
 
 ## Role Hierarchy (unfinished):
 * Supervisor
