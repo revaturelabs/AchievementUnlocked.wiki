@@ -12,6 +12,7 @@
 - Validation rule for at least 1 category on a certification?
 - Flow that sends associate an email and calendar with a reminder for upcoming certification attempt
 - Something to ensure that all the categories add up to 100% - is rational or is complete field gets updated
+- Validation rule of voucher codes because they follow a specific pattern
 ### Initial Cohort View - 3-5 hours
 - See each associates status, name, voucher, certification status, and attempts
 ### Cohort View Sorting/Filtering - 3-5 hours
