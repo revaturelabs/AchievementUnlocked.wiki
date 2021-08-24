@@ -5,7 +5,6 @@
 * Assigned To - Lookup (Associate)
 * Expiration Date - Date
 * Cert Type - Picklist [ADM, PD1]
-* Voucher Type - Picklist [Practice, Certification]
 
 
 
