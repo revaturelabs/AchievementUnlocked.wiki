@@ -51,15 +51,18 @@
 	* filter and sorting options shared with cohort view
 
 ## Page Layouts
-* 
+* Actual Exam
+* Practice Exam
 
 ## List Views
-* 
+* Cohort View
+* Staging View
 
 ## Triggers & Apex
+* backend processioning for categories
 
 ## Process Automation
-* Associates should recieve an email when assigned a new certification
+* Associates should receive an email when assigned a new certification
 
 ## Sales & Service Cloud
 * should associates need to be able to create cases when having issues?
