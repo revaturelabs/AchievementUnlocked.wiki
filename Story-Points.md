@@ -1,4 +1,4 @@
-##Maximum of 68 hours<br/>
+## Maximum of 68 hours<br/>
 ### Initialize an org with Objects and Fields - 1-2 hours
 ### Security - Roles and Hierarchies, Profiles - 1-2 hours
 ### Process Automation - 2-3 hours
