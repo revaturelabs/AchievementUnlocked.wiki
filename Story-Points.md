@@ -1,14 +1,40 @@
-
 ### Initialize an org with Objects and Fields - 1-2 hours
 ### Security - Roles and Hierarchies, Profiles - 1-2 hours
 ### Process Automation - 2-3 hours
+- When voucher assigned to an associate an email should be sent to them
 ### Initial Cohort View - 2-3 hours
+- See each associates status, name, voucher, certification status, and attempts
 ### Cohort View Sorting/Filtering - 3-4 hours
+- Sort by First, Last Name, Certification, Associate Status, Certification Status
+- Filter by Associate Status, Certification, Certification Status
 ### Initial Staging View - 2-3 hours
+- See all associates and their name, status, voucher, certification status, and attempts
+- Default page showing all associates in staging
 ### Staging View Sorting/filtering - 3-4 hours
-### Data Visualization - 4-6 hours 
+- Sort by First, Last Name, Certification, Associate Status, Certification Status
+- Filter by Associate Status, Certification, Certification Status
+### Data Visualization - 4-8 hours
+- Cohort by cohort basis
+- Global version showcases all 
+- Filter records based on months, years, curricula, and "other factors"
 ### Experience Site Initialization - 1-2 hours
-### Experience Site Login/Logout - 2-3 hours
-### Experience Site Associate Certificate Logging Page - 2-3 hours
-### Experience Site Voucher View - 1-3 hours
-### Cohort View Voucher Assignment - 2-3 hours
+### Experience Site Welcome Login/Logout - 2-6 hours
+- Login/Logout buttons that take you to the login page or display that you're logging out
+- Login Page taking information and validating
+### Experience Site Associate Certificate Achievement Page - 2-6 hours
+- Logging achievement status
+- Pending - date scheduled
+- Achieved - date achieved
+- Failed - date failed
+- Category scores then show overall score associated gained
+- Associate can review their exam scores by overall and category
+### Experience Site Voucher View - 2-6 hours
+- Associate should be able to see assigned vouchers
+- Divided between distinct categories based on type of voucher assigned
+- Optional attempt date listed for when it should be completed, and expiration date for voucher
+### Cohort Voucher View - 2-5 hours
+- Trainer perspective of vouchers assigned
+### Mock Data Creation - 2-3 hours
+- Create realistic mock data to be tested throughout the org
+### Slide Deck Creation - 2-3 hours
+### Presentation Practice - 2-4 hours
