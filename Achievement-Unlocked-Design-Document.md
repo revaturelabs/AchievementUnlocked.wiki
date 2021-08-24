@@ -4,7 +4,7 @@
 ## Custom Objects:
 ### [Cohort](/revaturelabs/AchievementUnlocked/wiki/Cohort-(Custom-Object))
 ### [Associate](/revaturelabs/AchievementUnlocked/wiki/Associate-(Custom-Object))
-### [Voucher](/revaturelabs/AchievementUnlocked/wiki/Assignment-(Custom-Object))
+### [Voucher](/revaturelabs/AchievementUnlocked/wiki/Voucher-(Custom-Object))
 ### [Attempts](/revaturelabs/AchievementUnlocked/wiki/Attempt-(Custom-Object))
 
 ## ERD:
