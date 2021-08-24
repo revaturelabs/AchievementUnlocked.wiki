@@ -29,7 +29,7 @@ A single object per certification, this contains all the information about a spe
         List<String> categoryStrings = categories.split(';');
         Map<String, Double> finalCategories = new Map<String, Double>();
         for(String curString: categoryString){ 
-            String curCat = curString.split(',');
+            List<String> curCat = curString.split(',');
             finalCategories.put(curCat[0], double.valueof(curCat[1]);
         }
         ```
