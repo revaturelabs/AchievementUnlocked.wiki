@@ -1,5 +1,4 @@
 ### Custom Field List
-* Program - Master-Detail (Program)
 * Start Date - Date
 * End Date - Formula (Program.length + Start_Date)
 
