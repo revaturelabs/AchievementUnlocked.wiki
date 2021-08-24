@@ -27,7 +27,7 @@
 
 * Cohort View
 
-![view image]("/revaturelabs/AchievementUnlocked/blob/main/images/wiki-images/cohort View.png")
+![view image](/revaturelabs/AchievementUnlocked/blob/main/images/wiki-images/cohort%20View.png)
 
 	* list of associates that belong to a cohort
 	* Status - (training, staging, selected, released)
@@ -66,7 +66,7 @@
 * if an instructor fails to meet an associates needs should it be escalated?
 
 ## Experience Cloud site
-![site image](/revaturelabs/AchievementUnlocked/blob/main/images/wiki-images/Experiance site.png)
+![site image](/revaturelabs/AchievementUnlocked/blob/main/images/wiki-images/Experiance%20site.png)
 
 ### Voucher Delivery
 	* Associates should be able to see assigned vouchers, in distinct categories by type
