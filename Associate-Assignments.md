@@ -1,10 +1,10 @@
 ## Project Lead
 
 ## Documentation
-### Richard 'Jerry' Laughter
+* Richard 'Jerry' Laughter
 
 ## Scrum Master
-### Dominic Romanello
+* Dominic Romanello
 
 ## Backend Developers
 
