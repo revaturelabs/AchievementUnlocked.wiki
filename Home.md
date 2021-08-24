@@ -3,6 +3,7 @@ Welcome to the Team Vanquish-Sinister Six "Achievement Unlocked" wiki!<br/>
 
 [Project Requirements](https://github.com/revaturelabs/AchievementUnlocked/wiki/Project-Requirements)<br/>
 [Harvey QA](https://github.com/revaturelabs/AchievementUnlocked/wiki/Harvey-QA)<br/>
+[Story Points](https://github.com/revaturelabs/AchievementUnlocked/wiki/Story-Points)<br/>
 <br/>
 ## **Week 1**
 [Client Meeting 8/20/21](https://github.com/revaturelabs/AchievementUnlocked/wiki/Client-Meeting-8-20-21)<br/>
