@@ -95,6 +95,46 @@ The user object will be used both for instructors and for associates, utilizing 
         * User Interface - Read
         * Testing, Debugging and Deployment - Read
 
+* The Staging Manager will be in charge of Staging
+    * Cohort
+        * Program - Read
+        * Start Date - Read
+        * End Date - Read (auto generated but can be changed)
+
+    * Voucher - Read/Edit/Delete
+        * Voucher Code - Read/Edit
+        * Voucher Type - Read/Edit
+        * Status - Read/Edit
+        * Certification - Read/Edit
+        * Assigned To - Read/Edit
+        * Expiration Date - Read
+
+    * Associate - Create/Read/Edit/Delete
+        * First Name - Read
+        * Last Name - Read
+        * NickName - Read
+        * FullName - Read
+        * User - Read
+        * Employment Read
+        * Status - Read/Edit
+        * Release Reason - Read/Edit
+
+    * Attempts - Read/Edit/Delete
+        * Assignment - Read/Edit
+        * Status - Read
+        * Configuration and Setup - Read
+        * Data and Analytics Management - Read
+        * Object Manager and Lightning App Builder - Read
+        * Productivity and Collaboration - Read
+        * Sales and Marketing Applications - Read
+        * Service and Support Applications - Read
+        * Workflow/Process Automation - Read
+        * Salesforce Fundamentals - Read
+        * Data Modeling and Management - Read
+        * Process Automation and Logic - Read
+        * User Interface - Read
+        * Testing, Debugging and Deployment - Read
+
 
 The associate will be the trainee
     * Cohort - 
