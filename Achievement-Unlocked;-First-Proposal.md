@@ -13,12 +13,12 @@
 ## ERD:
 ![ERD image](/revaturelabs/AchievementUnlocked/blob/main/images/wiki-images/ERD%20v3.png)
 
-## Role Hierarchy (unfinished):
+## Role Hierarchy
 * Supervisor
 	* Instructor
 		* Associate
 
-## User Interface - (unfinished)
+## User Interface
 * Data visualization
 	* Utilizing the D3 Chart Library
 	* displays charts based on pass/fail/release over time (month/year/all) and other factors
