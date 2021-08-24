@@ -20,7 +20,7 @@
 ## User Interface - (unfinished)
 * Data visualization
 	* Utilizing the D3 Chart Library
-	* displays charts based on pass/fail/release over time (month/year/all) and otehr factors
+	* displays charts based on pass/fail/release over time (month/year/all) and other factors
 		* proposal: users should also enter information related to training itself, such as trailhead badges and points
 			these could be used over time to determine correlations between failure and training and help improve the training program
 
@@ -61,11 +61,11 @@
 * should associates need to be able to create cases when having issues?
 * if an instructor fails to meet an associates needs should it be escalated?
 
-## Experiance Cloud site
+## Experience Cloud site
 ### Voucher Delivery
 	* Associates should be able to see assigned vouchers, in distinct categories by type
 	* Attempt date listed when completed & expiration date for voucher
-	* Associates should recieve email notification
+	* Associates should receive email notification
 ### Certification Achievement
 	* Associates need to be able to denote achievement status (Achieved, Failed, Pending)
 		* pending needs to take in scheduled date, achieved needs date achieved, failed needs failed
