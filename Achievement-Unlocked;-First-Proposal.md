@@ -27,7 +27,7 @@
 
 * Cohort View
 
-![view image](/revaturelabs/AchievementUnlocked/blob/main/images/wiki-images/cohort View.png)
+![view image]("/revaturelabs/AchievementUnlocked/blob/main/images/wiki-images/cohort View.png")
 
 	* list of associates that belong to a cohort
 	* Status - (training, staging, selected, released)
