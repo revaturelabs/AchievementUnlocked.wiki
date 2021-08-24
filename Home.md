@@ -6,3 +6,4 @@ Welcome to the Team Vanquish-Sinister Six "Achievement Unlocked" wiki!<br/>
 <br/>
 ## **Week 1**
 [Client Meeting 8/20/21](https://github.com/revaturelabs/AchievementUnlocked/wiki/Client-Meeting-8-20-21)<br/>
+[8/24/21 Standup](https://github.com/revaturelabs/AchievementUnlocked/wiki/8-24-21-Standup)<br/>
