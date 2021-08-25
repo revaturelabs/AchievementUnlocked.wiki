@@ -65,7 +65,7 @@
 - Plans on going through the wiki and design docs to catch up
 - No roadblocks, jumped into a moving car
 <br/>
-<br/>
+
 # 8-25-21
 
 ## D3 Team
