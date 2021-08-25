@@ -6,6 +6,7 @@ Welcome to the Team Vanquish-Sinister Six "Achievement Unlocked" wiki!<br/>
 [Harvey QA](https://github.com/revaturelabs/AchievementUnlocked/wiki/Harvey-QA)<br/>
 [Story Points](https://github.com/revaturelabs/AchievementUnlocked/wiki/Story-Points)<br/>
 [Experience Site Wire Frame](https://github.com/revaturelabs/AchievementUnlocked/wiki/Experience-Site-Wire-Frame)<br/>
+[D3 Data Visualization](https://github.com/revaturelabs/AchievementUnlocked/wiki/Team-D3---Data-Visualization)<br/>
 [Changelog](https://github.com/revaturelabs/AchievementUnlocked/wiki/Changelog)<br/>
 <br/>
 ## **Week 1**
