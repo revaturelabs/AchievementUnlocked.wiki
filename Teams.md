@@ -1,7 +1,7 @@
 * Head Team Lead - Dominic Romanello
 * Scrum Master - Blake Prescott
 
-### D3 Team
+### [D3 Team](https://github.com/revaturelabs/AchievementUnlocked/wiki/Team-D3---Data-Visualization)
 * Zack Frazier - Team Lead
 * Carlo Mejia
 * Jacob Schwartz
