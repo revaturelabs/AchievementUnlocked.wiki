@@ -14,10 +14,13 @@
 ### Experience Site Team
 * Operation Time Zone: Eastern Time
 * Team Members
-  * Blake Prescott - Team Lead
-  * Dominic Romanello
+  * Milan Winter - Team Lead
   * Jawad Chowdhury
-  * Greg Mannerburg
   * Joseph Wilkerson
-  * Milan Winter
+
+### Internal LWC Team
+* Operation Time Zone: Eastern Time
+* Team Members
+  * Blake Prescott - Team Lead
+  * Greg Mannerburg
   * Rafael Lostunau
