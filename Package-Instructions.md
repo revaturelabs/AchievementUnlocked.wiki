@@ -15,6 +15,7 @@
 10. Install Package 
 > sfdx force:<zero-width space>package:install --package "PACKAGENAME@VERSIONNAME" -w 1
 <br/>
+
 ## Updating the Package
 1. Go to a scratch org within the Dev Hub that you initially created the package in
 2. Make sure all the files you want to add are in their respective folders within the package
@@ -23,6 +24,7 @@
 4. Install where needed
 > sfdx force:<zero-width space>package:install --package "PACKAGENAME@VERSIONNAME" -w 1
 <br/>
+
 ## Installing a Package
 1. Create or go to the org for your project on VS Code
 2. Ensure the Dev Hub and Unlocked Packages are enabled
