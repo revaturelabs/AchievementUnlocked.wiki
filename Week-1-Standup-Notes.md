@@ -86,3 +86,38 @@
 * Created objects/fields
 * Created profiles/roles
 * Plans to have packages set up by the end of the day
+
+# 8-26-21
+## Internal Team
+### Greg
+Studied LWC and Package Based Development
+### Rafael
+Studied LWC and Package Based Development
+### Blake
+Studied LWC and Package Based Development, split experience team into
+
+## Experience Team
+### Joseph
+Studied LWC and Package Based Development
+### Jawad
+Created wireframe for the experience site, studied LWC
+### Milan 
+Created wireframe for the experience site, studied LWC
+
+## Backend Team
+### Nouh
+Worked on approval process, went over lecture for package based development, went over trailheads
+### Evan
+Helped out with TL and package based development, worked independently on process automation super badge, worked on attempt date flow, watched lecture videos
+### Jerry
+Expanded kanban board for emergency tickets (if people really need help), worked on getting data model and package structure implemented correctly, worked on mock data generator
+
+## D3 Team
+### Jacob
+Focused on learning D3, looked at documentation from the LWC site, working on deploying a static resource
+### Carlo
+Focused on researching D3, studying external resources, created a wiki page on D3 data vis for goals and requirements, plans to study more today and working on implementing static resources into the org
+### Zack 
+
+## Dominic
+Data Model is ready to go, package is working, profiles became a roadblock, but got around it with permission sets, edited fields on the attempt object, security should be good, checked in on teams and worked with them as needed. Plans to make sure teams get packages up today
