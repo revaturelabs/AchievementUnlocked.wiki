@@ -1,6 +1,7 @@
 Welcome to the Team Vanquish-Sinister Six "Achievement Unlocked" wiki!<br/>
 <br/>
 
+[Teams](https://github.com/revaturelabs/AchievementUnlocked/wiki/Teams)<br/>
 [Design Document](/revaturelabs/AchievementUnlocked/wiki/Achievement-Unlocked-Design-Document)<br/>
 [Project Requirements](https://github.com/revaturelabs/AchievementUnlocked/wiki/Project-Requirements)<br/>
 [Harvey QA](https://github.com/revaturelabs/AchievementUnlocked/wiki/Harvey-QA)<br/>
