@@ -8,7 +8,7 @@
 5. Make sure that all the files you want to add to the org are in their respective folders within the package directory
 6. Create a Scratch Org on your Dev Hub
 7. Create your package
-> sfdx force\:package\:create --name "PACKAGEFOLDERNAME" --description "DESCRIPTIONHERE" --path "PACKAGEFOLDERNAME" --packagetype Unlocked
+> sfdx force\:\package\:\create --name "PACKAGEFOLDERNAME" --description "DESCRIPTIONHERE" --path "PACKAGEFOLDERNAME" --packagetype Unlocked
 8. Create your package's version **REQUIRED**
 > sfdx \force:package:version:create\ --package PACKAGENAME -x -w 10
 9. Make sure you're on the org you want to install the package on.
