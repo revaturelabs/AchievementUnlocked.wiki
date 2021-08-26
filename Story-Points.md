@@ -28,6 +28,16 @@
 - Cohort by cohort basis
 - Global version showcases all 
 - Filter records based on months, years, curricula, and "other factors"
+
+radar chart/ spider chart for first graph
+ - average score for different certifications
+pie chart / donut chart
+ - for percentage of people who have certs vs those who don't
+bar chart
+ - people who pass on first attempt, second attempt, etc. of people who made the attempt
+overall pass rate
+ - pass rate on first attempt, pass rate on 2nd
+
 ### Experience Site Initialization - 1-2 hours
 ### Experience Site Welcome Login/Logout - 2-6 hours
 - Login/Logout buttons that take you to the login page or display that you're logging out
