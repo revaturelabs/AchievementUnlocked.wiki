@@ -1,0 +1,33 @@
+## Initially Creating a Package
+1. Create an Org you would like to work with
+2. Enable the Dev Hub and Unlocked Packages
+   * Setup -> Development -> Dev Hub
+   * Enable Dev Hub then Enable Unlocked Packages and Second-Generation Managed Packages ( **THIS CANNOT BE UNDONE** )
+3. Authorize the Org in your VS Code ( **Unadvised** You can skip this step, but you won't have a name for your org in your VS Code)
+4. Authorize the Dev Hub in your VS Code
+5. Make sure that all the files you want to add to the org are in their respective folders within the package directory
+6. Create a Scratch Org on your Dev Hub
+7. Create your package
+> sfdx force:package:create --name "PACKAGEFOLDERNAME" --description "DESCRIPTIONHERE" --path "PACKAGEFOLDERNAME" --packagetype Unlocked
+8. Create your package's version **REQUIRED**
+> sfdx force:package:version:create --package PACKAGENAME -x -w 10
+9. Make sure you're on the org you want to install the package on.
+10. Install Package 
+> sfdx force:package:install --package "PACKAGENAME@VERSIONNAME" -w 1
+<br/>
+## Updating the Package
+1. Go to a scratch org within the Dev Hub that you initially created the package in
+2. Make sure all the files you want to add are in their respective folders within the package
+3. Create a new version of the package within your scratch org that is within your org
+> sfdx force:package:version:create --package PACKAGENAME -x -w 10
+4. Install where needed
+> sfdx force:package:install --package "PACKAGENAME@VERSIONNAME" -w 1
+<br/>
+## Installing a Package
+1. Create or go to the org for your project on VS Code
+2. Ensure the Dev Hub and Unlocked Packages are enabled
+   * Setup -> Development -> Dev Hub
+   * Enable Dev Hub then Enable Unlocked Packages and Second-Generation Managed Packages ( **THIS CANNOT BE UNDONE** )
+3. Go to your scratch org within VS Code (or whatever org you're working with)
+4. Install in terminal
+> sfdx force:package:install --package "PACKAGENAME@VERSIONNAME" -w 1
