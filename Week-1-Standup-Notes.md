@@ -121,3 +121,47 @@ Focused on researching D3, studying external resources, created a wiki page on D
 
 ## Dominic
 Data Model is ready to go, package is working, profiles became a roadblock, but got around it with permission sets, edited fields on the attempt object, security should be good, checked in on teams and worked with them as needed. Plans to make sure teams get packages up today
+
+# 8-27-21
+## Internal LWC Team
+### Rafael
+Started working on lwc trailheads, began work on cohort view
+
+### Greg
+Finished LWC Badges, worked on basic cohort view, paired programming with staging view
+
+### Blake
+Got package created, troubleshot package, pair programmed staging view
+
+## D3 Team
+### Jacob
+Uploaded base package to org, encountered bug in static resources, resolved it, went over D3
+
+### Carlo
+Divied up requirements in kanban board, worked on radar chart
+
+### Zack
+
+
+## Experience Team
+### Joseph
+Worked on package based dev trailheads, worked on setting up dev hub and package, practiced for cert
+
+### Jawad
+Working on badges for LWC, worked on getting the package going, wants to work on lwc for homepage
+
+### Milan
+Built package for experience site, started working on components for login page
+
+## Backend Team
+### Jerry
+Team finished assigned tasks, created new fields on voucher object, took new tickets
+
+### Evan
+Studied pd1 exam, got flow working, packaged the base package, no roadblocks
+
+### Nouh
+Finished issues assigned to him, got new issues assigned to him
+
+## Dom
+Helped teams with packages, helped people who came to him with issues, kept tabs on teams/team leads
