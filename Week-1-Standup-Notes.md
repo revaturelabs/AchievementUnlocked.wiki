@@ -141,6 +141,7 @@ Uploaded base package to org, encountered bug in static resources, resolved it, 
 Divied up requirements in kanban board, worked on radar chart
 
 ### Zack
+Created a generalized pie chart component, idea being comparing the people with certs and without certs; can just switch out the general records; after work was able to get a rough sample working; implemented apex queries to get info and connecting queries to LWC
 
 
 ## Experience Team
