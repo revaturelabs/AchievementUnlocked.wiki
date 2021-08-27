@@ -5,8 +5,10 @@ Welcome to the Team Vanquish-Sinister Six "Achievement Unlocked" wiki!<br/>
 [Teams](https://github.com/revaturelabs/AchievementUnlocked/wiki/Teams)<br/>
 [Design Document](/revaturelabs/AchievementUnlocked/wiki/Achievement-Unlocked-Design-Document)<br/>
 [Story Points](https://github.com/revaturelabs/AchievementUnlocked/wiki/Story-Points)<br/>
+
 ## Helper
 [Harvey QA](https://github.com/revaturelabs/AchievementUnlocked/wiki/Harvey-QA)<br/>
+[Certifications & Topics](https://github.com/revaturelabs/AchievementUnlocked/wiki/Certifications-&-Topics)<br/>
 [Package Development](https://github.com/revaturelabs/AchievementUnlocked/wiki/Package-Instructions)<br/>
 [Experience Site Wire Frame](https://github.com/revaturelabs/AchievementUnlocked/wiki/Experience-Site-Wire-Frame)<br/>
 [D3 Data Visualization](https://github.com/revaturelabs/AchievementUnlocked/wiki/Team-D3---Data-Visualization)<br/>
