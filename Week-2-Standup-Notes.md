@@ -16,3 +16,11 @@ formula field for total weighted score, display based on certification type, cre
 
 ### Jerry
 currently in the process of merging the base package and backend packages due to the need of the backend team to work on the base package and the inevitability of other teams depending on the backend package. Checking over existing changes to confirm they will all work in the base package without issue
+
+## Experience Team
+Had issues with layouts in the base package, 
+
+## D3
+Testing chart to group data by cohorts, Carlo was having trouble rerendering datacharts, Jacob is wrapping up bar chart, implemented extra utilities
+
+
