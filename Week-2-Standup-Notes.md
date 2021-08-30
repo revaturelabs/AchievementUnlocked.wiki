@@ -21,6 +21,14 @@ currently in the process of merging the base package and backend packages due to
 Had issues with layouts in the base package, 
 
 ## D3
-Testing chart to group data by cohorts, Carlo was having trouble rerendering datacharts, Jacob is wrapping up bar chart, implemented extra utilities
+
+### Zack
+Testing chart to group data by cohorts
+
+### Carlo 
+was having trouble rerendering datacharts but Zack encountered a similar problem and they expect to have it wrapped up quickly
+
+### Jacob 
+Wrapping up bar chart, implemented extra utilities
 
 
