@@ -20,4 +20,5 @@ Welcome to the Team Vanquish-Sinister Six "Achievement Unlocked" wiki!<br/>
 [Week 1 Standups](https://github.com/revaturelabs/AchievementUnlocked/wiki/Week-1-Standup-Notes)<br/>
 <br/>
 
-## **Week **
+## **Week 2**
+[Week 2 Standups](https://github.com/revaturelabs/AchievementUnlocked/wiki/Week-2-Standup-Notes)<br/>
