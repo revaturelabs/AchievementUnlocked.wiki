@@ -3,7 +3,7 @@ Welcome to the Team Vanquish-Sinister Six "Achievement Unlocked" wiki!<br/>
 
 [Project Requirements](https://github.com/revaturelabs/AchievementUnlocked/wiki/Project-Requirements)<br/>
 [Teams](https://github.com/revaturelabs/AchievementUnlocked/wiki/Teams)<br/>
-[Design Document](/revaturelabs/AchievementUnlocked/wiki/Achievement-Unlocked-Design-Document)<br/>
+[Design Document](/revaturelabs/AchievementUnlocked/wiki/Design-Document)<br/>
 [Story Points](https://github.com/revaturelabs/AchievementUnlocked/wiki/Story-Points)<br/>
 
 ## Helper
