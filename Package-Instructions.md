@@ -33,3 +33,6 @@
 3. Go to your scratch org within VS Code (or whatever org you're working with)
 4. Install in terminal
 > sfdx force:<zero-width space>package:install --package "PACKAGENAME@VERSIONNAME" -w 1
+
+## General Notes
+- When installing, editing, creating, or versioning a package make sure that no all packages in the sfdx-project.json have to exist in your directories. They don't necessarily have to have anything in them, but it will fail to do anything with an "InvalidPackageDirectory." If you're getting that error, then most likely that's the problem.
