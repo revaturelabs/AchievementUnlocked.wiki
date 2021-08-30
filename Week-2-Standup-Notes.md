@@ -6,3 +6,13 @@ Finished initial staging view, need some extra fields on some objects but no maj
 Finished initial cohort view, hasn't implemented all the fields but that's like 5 minutes if we have everything on the objects
 ### Rafael
 Also worked on cohort view, intends to work on filtering.
+
+## Backend Team
+### Nouh
+finished the issues on friday, created a relationship between associate and cohort, and roll up summary on voucher and attempts, added formula field to be on the voucher object for remaining attempts, added validation rule to match voucher and attempt type
+
+### Evan
+formula field for total weighted score, display based on certification type, created record types for different cert types so correct topic input fields would be displayed using page layouts, lightning record pages couldn't fulfill needs to add dependent picklist to control field visibility
+
+### Jerry
+currently in the process of merging the base package and backend packages due to the need of the backend team to work on the base package and the inevitability of other teams depending on the backend package. Checking over existing changes to confirm they will all work in the base package without issue
