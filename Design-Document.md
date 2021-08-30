@@ -1,5 +1,7 @@
 ## Standard Objects:
 ### [User](/revaturelabs/AchievementUnlocked/wiki/User-(Standard-Object))
+### Account
+### Contact
 
 ## Custom Objects:
 ### [Cohort](/revaturelabs/AchievementUnlocked/wiki/Cohort-(Custom-Object))
@@ -11,9 +13,14 @@
 ![ERD image](/revaturelabs/AchievementUnlocked/blob/main/images/wiki-images/ERD%20v7.png)
 
 ## Role Hierarchy
-* Supervisor
-	* Instructor
-		* Associate
+* CEO
+   * CTO
+      * Manager of Technology
+         * Lead Instructor
+            * Instructor
+               * Associate
+         * Sales Associate
+         * Staging Manager
 
 ## User Interface
 * Data visualization
@@ -38,9 +45,6 @@
 	* assignment button should be deactivated once delivered, should later update to say pending when registered to say used
 	* filter: Status, Certification, Certification Status
 	* sort: first name, last name, certification, status, certification status
-
-* Associate View
-	*
 
 * Staging View
 	* should be identical to the cohort view, but for all associates in staging regardless of cohort
@@ -67,6 +71,9 @@
 
 ## Experience Cloud site
 ![site image](/revaturelabs/AchievementUnlocked/blob/main/images/wiki-images/Experiance%20site.png)
+
+### Associate Login
+        * Associates will be able to login and logout utilizing the built in Salesforce components.
 
 ### Voucher Delivery
 	* Associates should be able to see assigned vouchers, in distinct categories by type
