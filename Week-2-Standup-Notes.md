@@ -19,7 +19,7 @@ currently in the process of merging the base package and backend packages due to
 
 ## Experience Team
 ### Milan
-Team had issues with missing layouts in the base package, resolved. 
+Team had issues with missing layouts in the base package, resolved. Working on fleshing out the main homepage and the certification page, CSS for the overall website, and a nav bar.
 
 ## D3
 ### Zack
