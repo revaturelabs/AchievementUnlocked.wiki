@@ -55,7 +55,7 @@ Roadblocked while waiting for package, installing took a while, Carlo got radar 
 
 ## Experience
 ### Milan
-Working on fleshing out pages, trying to implement a js calendar to display exams, no roadblocks.
+Working on fleshing out pages, Nav bar, trying to implement a js calendar to display exams, no roadblocks.
 
 ## Dom
 Moved Evan to the experience team
