@@ -32,6 +32,16 @@ was having trouble rerendering datacharts but Zack encountered a similar problem
 Wrapping up bar chart, implemented extra utilities
 
 # 8-31-21
+## Internal Team
+### Greg
+Worked on combining the common components of the cohort and staging views, hit a roadblock towards the end of the day involving the associates list, resolution in progress
+
+### Rafael
+Worked on the search bar for searching and filtering
+
+### Blake
+Worked on implementing pagination, converting the associates list query to a dynamic query, and column sorting.
+
 ## Backend Team
 ### Nouh
 studied lightning web components from trailheads, studied for the PD1
