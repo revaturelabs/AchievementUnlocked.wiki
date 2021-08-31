@@ -9,7 +9,7 @@
 
 8/31/2021
 * Zack
-  * roadblocked yesterday, worked out last night 
+  * roadblocked getting the base package installed yesterday, worked out last night - should be able to finish the utility of the pie chart today, the final parts are coded up but needs to be tested 
 * Carlo
   * fixed the roadblock he ran into yesterday, can load in different datasets and changes the shape of his radar chart, does not change the location of the points in the data
 * Jacob
