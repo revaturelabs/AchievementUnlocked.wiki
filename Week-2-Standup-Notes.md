@@ -31,4 +31,7 @@ was having trouble rerendering datacharts but Zack encountered a similar problem
 ### Jacob 
 Wrapping up bar chart, implemented extra utilities
 
+# 8-31-21
+### studied lightning web components from trailheads, studied for the PD1
 
+### finished rolling up all the changes into the final basepackage including the flows and determined how to create a package version using new flags. Disbanded the backend team
