@@ -47,4 +47,12 @@ Worked on implementing pagination, converting the associates list query to a dyn
 studied lightning web components from trailheads, studied for the PD1
 
 ### Jerry
-finished rolling up all the changes into the final basepackage including the flows and determined how to create a package version using new flags. Disbanded the backend team
+finished rolling up all the changes into the final base package including the flows and determined how to create a package version using new flags. Disbanded the backend team
+
+## D3
+### Zack
+Roadblocked while waiting for package, installing took a while, Carlo got radar chart up, needs fine tuning, Jacob updated bar chart, still fine tuning
+
+## Experience
+### Milan
+Working on fleshing out pages, trying to implement a js calendar to display exams, no roadblocks.
