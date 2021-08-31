@@ -43,6 +43,8 @@ Worked on the search bar for searching and filtering
 Worked on implementing pagination, converting the associates list query to a dynamic query, and column sorting.
 
 ## Backend Team
+Finished restructuring backend with latest requirements, implemented eligibility date field, created a flow that goes off whenever a voucher is assigned to them, sending them an email letting them know when their exam is and if they need to reschedule
+
 ### Nouh
 studied lightning web components from trailheads, studied for the PD1
 
