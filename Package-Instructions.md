@@ -10,7 +10,7 @@
 7. Create your package
 > sfdx force:<zero-width space>package:create --name "PACKAGEFOLDERNAME" --description "DESCRIPTIONHERE" --path "PACKAGEFOLDERNAME" --packagetype Unlocked
 8. Create your package's version **REQUIRED**
-> sfdx force:<zero-width space>package:version:create --package PACKAGENAME -x -w 10
+> sfdx force:<zero-width space>package:version:create --package PACKAGENAME --definitionfile config/project-scratch-def.json -x -w 10
 9. Make sure you're on the org you want to install the package on.
 10. Install Package 
 > sfdx force:<zero-width space>package:install --package "PACKAGENAME@VERSIONNAME" -w 1
