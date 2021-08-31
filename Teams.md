@@ -17,6 +17,8 @@
   * Milan Winter - Team Lead
   * Jawad Chowdhury
   * Joseph Wilkerson
+  * Evan DeVizio - Temporary
+  * Nouh Anies - Temporary
 
 ### Internal LWC Team
 * Operation Time Zone: Eastern Time
@@ -24,3 +26,4 @@
   * Blake Prescott - Team Lead
   * Greg Mannerburg
   * Rafael Lostunau
+  * Jerry Laughter - Temporary
