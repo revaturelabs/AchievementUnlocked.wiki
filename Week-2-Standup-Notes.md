@@ -60,4 +60,4 @@ Roadblocked while waiting for package, installing took a while, Carlo got radar 
 Working on fleshing out pages, Nav bar, trying to implement a js calendar to display exams, no roadblocks.
 
 ## Dom
-Moved Evan to the experience team, plans to do all the package installation work.
+Moved Evan to the experience team, plans finish updating the base package by 11, do all the package installation work. Moved Jerry to internal team, Nouh to experience team.
