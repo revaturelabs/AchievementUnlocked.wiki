@@ -8,7 +8,7 @@
 * Max Date - Roll-Up Summary (MAX Attempt)
 * Number of Attempts - Roll-Up Summary (COUNT Attempt)
 * Remaining Attempts - Formula (Number)
-   * 
+   * 6 - Number_of_Attempts__c
 * Status - Picklist [Unused, Delivered, Pending, Used]
 * Voucher Code - Text(Unique Case Insensitive)
 * Voucher Type - Picklist [Practice, Certification]
