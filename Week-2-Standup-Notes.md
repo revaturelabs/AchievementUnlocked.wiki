@@ -61,3 +61,12 @@ Working on fleshing out pages, Nav bar, trying to implement a js calendar to dis
 
 ## Dom
 Moved Evan to the experience team, plans finish updating the base package by 11, do all the package installation work. Moved Jerry to internal team, Nouh to experience team.
+
+# 9-1-21
+## Internal
+
+## Experience
+
+## Backend
+
+## D3
