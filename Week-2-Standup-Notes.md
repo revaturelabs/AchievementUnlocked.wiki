@@ -71,13 +71,20 @@ Worked on events with Greg, event tells associate list to get a list of all asso
 Worked with Rafael to make filter LWC, hit roadblock when dealing with getting the picklist values but resolved it toward the end of the day, currently working on refactoring the apex controller to work with the new filter.
 
 ### Greg
-Worked with Jerry to fix method overloading bug.
+In addition to the stuff with Jerry, worked with Jerry to fix method overloading bug.
 
 ### Rafael
 Worked with Blake on search filter, laid the initial groundwork for it the previous day.
 
 ## Experience
+### Milan
+Completed Nav Bar, wants to have everything fleshed out by tomorrow and just do css and testing on Friday. Evan and Nouh are still learning stuff on LWC, getting started on page for real today.
 
 ## Backend
 
 ## D3
+### Zack
+Done working on component's apex controller, Jacob and Carlo are almost done, Carlo hit roadblock with not having permission to see certain fields as a lead trainer.
+
+## Dom
+Worked on getting new base package set up, hit roadblock
