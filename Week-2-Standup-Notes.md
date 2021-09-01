@@ -64,6 +64,17 @@ Moved Evan to the experience team, plans finish updating the base package by 11,
 
 # 9-1-21
 ## Internal
+### Jerry
+Worked on events with Greg, event tells associate list to get a list of all associates. Working on verifying we have all the information from other selections, dropdown menu and due date. Plans to work on apex backend. Roadblock getting values from the dropdown menu.
+
+### Blake
+Worked with Rafael to make filter LWC, hit roadblock when dealing with getting the picklist values but resolved it toward the end of the day, currently working on refactoring the apex controller to work with the new filter.
+
+### Greg
+Worked with Jerry to fix method overloading bug.
+
+### Rafael
+Worked with Blake on search filter, laid the initial groundwork for it the previous day.
 
 ## Experience
 
