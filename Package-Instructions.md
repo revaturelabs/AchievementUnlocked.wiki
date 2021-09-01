@@ -33,9 +33,11 @@
 3. Go to your scratch org within VS Code (or whatever org you're working with)
 4. Install in terminal
 > sfdx force:<zero-width space>package:install --package "PACKAGENAME@VERSIONNAME" -w 1
+<br/>
 
 ## General Notes
 - When installing, editing, creating, or versioning a package make sure that no all packages in the sfdx-project.json have to exist in your directories. They don't necessarily have to have anything in them, but it will fail to do anything with an "InvalidPackageDirectory." If you're getting that error, then most likely that's the problem.
+<br/>
 
 ## BasePackage Installation Notes
 After you install the BasePackage you will have to go into the org and manually do a couple things.
@@ -49,3 +51,4 @@ After you install the BasePackage you will have to go into the org and manually 
 8. Click Attempts
 9. Click Edits
 10. Under Attempt: Record Types and Page Layout Assignments check all the boxes for Administrator, Advanced Administrator, JavaScript Developer I, Platform App Builder, Platform Developer I, Platform Developer II
+<br/>
