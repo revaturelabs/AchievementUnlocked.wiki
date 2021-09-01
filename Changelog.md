@@ -15,3 +15,14 @@
       * Deleted Assignment Master-Detail
       * Deleted Status Picklist
    * Associate
+      * Added a lookup relationship to Account
+      * Added a lookup relationship to Cohort
+      * Added an email field named Email
+      * Deleted the Password field; will already have a related password when fully developed
+   * Voucher
+      * Added a picklist field of Certification Type with ADM, Advanced ADM, Platform Developer I, Platform Developer II, JavaScript Developer I, and Platform App Builder
+      * Added a checkbox field named Certified
+      * Added a date field named Eligible by
+      * Added a roll-up summary of MAX Attempts named Max Date
+      * Added a roll-up summary of COUNT Attempts named Number of Attempts
+      * Added a Formula field that calculates the number of attempts remaining named Remaining Attempts
