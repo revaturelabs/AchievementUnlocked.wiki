@@ -1,27 +1,25 @@
 ### Custom Field List
+* Account - Lookup(Account)
+* Cohort - Lookup(Cohort)
+* Current Status - Picklist [Training, Staging, Selected, Released]
+* Email - Email
+* Employment Start Date - Date
 * First Name - Text
+* FullName - Formula
+   * First_Name__c + " " + Last_Name__c + ": " + Nickname__c
 * Last Name - Text
 * NickName - Text
-* FullName - Formula ( First_Name__c + NickName + Last_Name__c)
-* User - Master-Detail(User)
-* Employment Start Date - Date
-* Current Status - Picklist [Training, Staging, Selected, Released]
 * Release Reason - TextArea
-* Selected By - Text / Lookup (Account)
-* Password - Hidden Text
+* User - Lookup(User)
+
 ### Purpose
 Tracking the associates progress through the program, related Assignment list provides a means of processing their current overall status within the system
 
-### Record Types
-
 ### Page Layouts
+![SalesforceAssociatePage](https://github.com/revaturelabs/AchievementUnlocked/blob/main/images/wiki-images/SalesforceAssociatePage.PNG)
 
 ### Related Lists
-* Assignments
-
-### Structure
-
-### List Views
+* Vouchers
 
 ### Related Experience Site Pages
 
