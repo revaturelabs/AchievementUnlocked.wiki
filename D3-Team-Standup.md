@@ -14,3 +14,11 @@
   * fixed the roadblock he ran into yesterday, can load in different datasets and changes the shape of his radar chart, does not change the location of the points in the data
 * Jacob
   * updated his stacked graph to get it going sideways instead of vertically, added a tooltip but work in progress, after that plans to install the base package
+
+9/1/2021
+* Zack
+  * done working on component and testing Apex controller, need to do JEST testing
+* Carlo
+  * close to moving to testing, roadblock with the attempt object with field-level security being messed up on some fields, 
+* Jacob
+  * finishing up component functionality
