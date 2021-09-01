@@ -43,7 +43,7 @@
 * Workflow/Process Automation - Percent(3, 2)
 
 ### Purpose
-* Tracks the score of each attempt
+Tracks the score of each attempt by showing topics of each certification based on the record type selected when creating the attempt. It utilizes the approximate score based on the topic scores entered. This can help the Instructors tweak their future cohorts' training to better the subjects taught to increase performance. Attempt Type is matched to the voucher's attempt type to ensure that the two attempt types match. 
 
 ### Record Types
 * ADM
@@ -54,6 +54,8 @@
 * Platform App Developer
 
 ### Page Layouts
+Every layout has this similar design. The difference being the topics in the results section are different based on the different record types.
+![SalesforceAttemptCreation.png](https://github.com/revaturelabs/AchievementUnlocked/blob/main/images/wiki-images/SalesforceAttemptCreation.PNG)
 
 ### Related Experience Site Pages
 
