@@ -55,6 +55,7 @@ Tracks the score of each attempt by showing topics of each certification based o
 
 ### Page Layouts
 Every layout has this similar design. The difference being the topics in the results section are different based on the different record types.
+
 ![SalesforceAttemptCreation.png](https://github.com/revaturelabs/AchievementUnlocked/blob/main/images/wiki-images/SalesforceAttemptCreation.PNG)
 
 ### Related Experience Site Pages
