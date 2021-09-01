@@ -20,7 +20,7 @@
 1. Go to a scratch org within the Dev Hub that you initially created the package in
 2. Make sure all the files you want to add are in their respective folders within the package
 3. Create a new version of the package within your scratch org that is within your org
-> sfdx force:<zero-width space>package:version:create --package PACKAGENAME -x -w 10
+> sfdx force:<zero-width space>package:version:create --package PACKAGENAME --definitionfile config/project-scratch-def.json -x -w 10
 4. Install where needed
 > sfdx force:<zero-width space>package:install --package "PACKAGENAME@VERSIONNAME" -w 1
 <br/>
