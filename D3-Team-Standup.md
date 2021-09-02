@@ -22,3 +22,11 @@
   * close to moving to testing, roadblock with the attempt object with field-level security being messed up on some fields, 
 * Jacob
   * finishing up component functionality
+
+9/2/2021
+* Zack
+  * roadblock with JEST testing, doesn't generate the DOM correctly
+* Carlo
+  * finished his component
+* Jacob
+  * installed the package correctly, started working on his Apex controller
