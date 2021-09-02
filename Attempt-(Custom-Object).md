@@ -58,5 +58,14 @@ Every layout has this similar design. The difference being the topics in the res
 
 ![SalesforceAttemptCreation.png](https://github.com/revaturelabs/AchievementUnlocked/blob/main/images/wiki-images/SalesforceAttemptCreation.PNG)
 
+### Triggers
+* AttemptTriggerHandler.setEligibility
+   * After Insert, After Update, After Delete, After Undelete
+   * Sets the Eligible by field
+
+### Validation Rules
+* Type_Match_Validation
+   * Matches the Attempt Type on Attempt to Voucher Type on Voucher
+
 ### Related Experience Site Pages
 
