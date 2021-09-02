@@ -88,3 +88,17 @@ Done working on component's apex controller, Jacob and Carlo are almost done, Ca
 
 ## Dom
 Worked on getting new base package set up, hit roadblock
+
+# 9-2-21
+## Internal
+### Blake
+Got filter working, worked on portfolio, working on filling out displayed columns.
+
+### Greg
+Got portfolio accepted, worked on assignment bar, working on the apex code to assign vouchers to associates, has question for Harvey about it. Also working on the cohort view's display.
+
+### Rafael
+Worked on portfolio and tests. Filter tests should done by lunch today.
+
+### Jerry
+Worked on voucher assignment bar. Had an idea for a different layout. Ran into roadblock involving asynchronous call in the apex controller.
