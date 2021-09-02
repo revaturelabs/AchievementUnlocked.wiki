@@ -102,3 +102,11 @@ Worked on portfolio and tests. Filter tests should done by lunch today.
 
 ### Jerry
 Worked on voucher assignment bar. Had an idea for a different layout. Ran into roadblock involving asynchronous call in the apex controller.
+
+## D3
+### Zack
+Ran into a roadblock with Jest testing and D3, basically done outside of that. Carlo just needs to do testing, Jacob just needs to do an apex controller.
+
+## Experience
+### Milan
+Evan and Nouh are close to being done, hoping that by Monday they'll just have CSS and testing, finishing up a modal today. Wants to do testing tomorrow.
