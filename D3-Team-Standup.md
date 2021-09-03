@@ -30,3 +30,11 @@
   * finished his component
 * Jacob
   * installed the package correctly, started working on his Apex controller
+
+9/3/2021
+* Zack
+  * Working on functionality requested by Harvey yesterday, minor graphical glitch to fix
+* Carlo
+  * Functionality finished, minus sort by finished cohorts, next step create the event subscription to sync up with cohort view
+* Jacob
+  * Almost done, working on implementing Harvey's additional functionality from yesterday
