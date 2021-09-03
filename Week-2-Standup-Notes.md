@@ -125,3 +125,14 @@ Finished the functionality on the mass assignment component, began work on vouch
 
 ### Blake
 Studied for PD1, fixed problems with pagination, worked on certification filter, edited displayed columns, made cert list.
+
+## D3
+### Zack
+Worked on functionality requested by Harvey yesterday and working on bugs. Wants to work with experience team on showing d3 components in the LWCs.
+
+## Experience
+### Milan
+Still need to finish the homepage, tweaks to the certification page. Ran into roadblocks involving the date, thinks it's an experience site issue. Attempts page is looking good, Nouh is having a roadblock with the modal for attempts.
+
+## Dom
+Updated changelog, updated flows and object pages on the wiki, been making notes of known issues and bugs for the next teams to work on it, helped people with problems as they popped up.
