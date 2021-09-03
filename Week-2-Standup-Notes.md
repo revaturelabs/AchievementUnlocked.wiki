@@ -110,3 +110,18 @@ Ran into a roadblock with Jest testing and D3, basically done outside of that. C
 ## Experience
 ### Milan
 Evan and Nouh are close to being done, hoping that by Monday they'll just have CSS and testing, finishing up a modal today. Wants to do testing tomorrow.
+
+# 9-3-21
+
+## Internal Team
+### Greg
+Worked on getting filtering to work with the cohort view. Wrote test cases for view controller functions.
+
+### Rafael
+Worked on tests mainly, ran into a roadblock with configuration.
+
+### Jerry
+Finished the functionality on the mass assignment component, began work on voucher generator. Studied for PD1.
+
+### Blake
+Studied for PD1, fixed problems with pagination, worked on certification filter, edited displayed columns, made cert list.
