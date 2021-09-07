@@ -17,10 +17,9 @@ Welcome to the Team Vanquish-Sinister Six "Achievement Unlocked" wiki!<br/>
 [Changelog](https://github.com/revaturelabs/AchievementUnlocked/wiki/Changelog)<br/>
 <br/>
 
-## **Week 1**
+## **Iteration 1**
 [Client Meeting 8/20/21](https://github.com/revaturelabs/AchievementUnlocked/wiki/Client-Meeting-8-20-21)<br/>
 [Week 1 Standups](https://github.com/revaturelabs/AchievementUnlocked/wiki/Week-1-Standup-Notes)<br/>
-<br/>
-
-## **Week 2**
 [Week 2 Standups](https://github.com/revaturelabs/AchievementUnlocked/wiki/Week-2-Standup-Notes)<br/>
+[Week 3 Standups](https://github.com/revaturelabs/AchievementUnlocked/wiki/Week-3-Notes)
+<br/>
