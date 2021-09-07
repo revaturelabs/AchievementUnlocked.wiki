@@ -10,6 +10,8 @@
   * cohortBarGraphIndex
 * Each of these charts displays information based on the selected cohort.
 # Attributes
+* cohortId: The id of the currently selected cohort. Used to select the cohort id for the baseView, certificatesChart, carloTest, and cohortBarGraphIndex components. When null the associates accordion section is not displayed.
+* filter: Passed in to the cohortList component to only display the selected type of cohorts.
 
 # Lifecycle Functions
 * renderedCallback for getting the associates accordion section to display when a cohort is selected.
