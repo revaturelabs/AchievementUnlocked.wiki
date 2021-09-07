@@ -7,6 +7,7 @@
 * Passed - Checkbox
 * Record Type - Record Type
 * Voucher - Master-Detail Relationship
+* textDate - formula( TEXT(Date__c) )
 
 * Asynchronous Programming - Percent(3, 2)
 * Auditing and Monitoring - Percent(3, 2)
