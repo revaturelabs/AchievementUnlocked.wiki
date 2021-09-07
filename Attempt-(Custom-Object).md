@@ -68,6 +68,26 @@ Every layout has this similar design. The difference being the topics in the res
    * Matches the Attempt Type on Attempt to Voucher Type on Voucher
 
 ### Weighted Field
+The weighted field takes an account of the different fields based on the total scoring metrics of that specific exam
+
+#### ADM:
+* Security and Access: 20%
+* Extending Custom Objects and Applications: 8%
+* Auditing and Monitoring: 6%
+* Sales Cloud Applications: 10%
+* Service Cloud Applications: 10%
+* Data Management: 10%
+* Content Management: 3%
+* Change Management: 10%
+* Analytics, Reports and Dashboards: 10%
+* Process Automation: 13%
+
+#### PD1:
+* Salesforce fundamentals: 7%
+* Data modeling and management: 13%
+* Process automation and logic: 40%
+* User interface: 23%
+* Testing, debugging and deployment: 17%
 
 
 ### Related Experience Site Pages
