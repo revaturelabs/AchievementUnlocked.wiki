@@ -1,7 +1,7 @@
 ### Custom Field List
 * Analytics, Reports and Dashboards - Percent(3, 2)
 * App Deployment - Percent(3, 2)
-* Approx. Weighted Score - Formula(Percent)
+* [Approx. Weighted Score - Formula(Percent)](#weighted-field)
    * This formula takes a Case and determines the record type of the attempt and calculates the total approximate score of the attempt based on the weight of the topics and returns a percent
 * Asynchronous Programming - Percent(3, 2)
 * Attempt Type - Picklist [Practice, Certification]
@@ -66,6 +66,9 @@ Every layout has this similar design. The difference being the topics in the res
 ### Validation Rules
 * Type_Match_Validation
    * Matches the Attempt Type on Attempt to Voucher Type on Voucher
+
+### Weighted Field
+
 
 ### Related Experience Site Pages
 
