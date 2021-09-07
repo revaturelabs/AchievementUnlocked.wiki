@@ -16,6 +16,11 @@ There are four possible settings for the filters. I will use (cohort, certificat
   * defaults to "" (empty string)
 
 # Lifecycle Functions
+* connectedCallback
+  * if a cohort-id was provided then a graph is rendered for a specific cohort and all certifications
+  * if a cohort-id was not provided, then a graph is rendered for all associates and all certifications
+
 # Functions
+
 # Niche Details
 # Known Bugs
