@@ -69,6 +69,7 @@ Every layout has this similar design. The difference being the topics in the res
 
 ### Weighted Field
 The weighted field takes an account of the different fields based on the total scoring metrics of that specific exam
+This and the referenced fields can be replaced in later versions using a single text field with the scores in comma separated values, the final score can be retrieved by getting a JSON string from a dynamically created Certification object that can contain all the information pertaining to a specific certification.
 
 #### ADM:
 * Security and Access: 20%
@@ -89,6 +90,46 @@ The weighted field takes an account of the different fields based on the total s
 * User interface: 23%
 * Testing, debugging and deployment: 17%
 
+#### Advanced ADM:
+* Security and Access: 20%
+* Extending Custom Objects and Applications: 8%
+* Auditing and Monitoring: 6%
+* Sales Cloud Applications: 10%
+* Service Cloud Applications: 10%
+* Data Management: 10%
+* Content Management: 3%
+* Change Management: 10%
+* Analytics, Reports and Dashboards: 10%
+* Process Automation: 13%
+
+#### PD2:
+* Salesforce Fundamentals: 5%
+* Data Modeling and Management: 6%
+* Process Automation and Logic: 20%
+* User Interface: 19%
+* Performance: 16%
+* Integration: 15%
+* Testing: 14%
+* Debug and Deployment Tools: 5%
+
+#### Platform App Builder
+* Salesforce Fundamentals: 23%
+* Data Modeling and Management: 22%
+* Business Logic and Process Automation: 28%
+* User Interface: 17%
+* App Deployment: 10%
+
+#### JS Developer 1
+* Variables, types, and collections: 23%
+* Objects, functions, and classes: 25%
+* Browsers and events: 17%
+* Debugging and error handling: 7%
+* Asynchronous programming: 13%
+* Server-side JavaScript: 8%
+* Testing: 7%
+
+
+#### 
 
 ### Related Experience Site Pages
 
