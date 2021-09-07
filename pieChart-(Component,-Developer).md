@@ -4,10 +4,10 @@ The pieChart component is used to generate an arbitrary pie chart, a legend, and
 
 # Attributes
 
-* id: <string> (optional)
+* id: [string] (optional)
   * an id can be provided which will become the data-id on the svg tag for the pie chart
   * defaults to "pie-chart"
-* width: <number> (optional)
+* width: [number] (optional)
   * the width of the pie chart to be generated
   * defaults to 150
 * height: <number> (optional)
