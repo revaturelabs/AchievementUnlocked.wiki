@@ -42,5 +42,9 @@ There are four possible settings for the filters. I will use (cohort, certificat
 *  serializeData(numberWithCerts: (number), numberWithoutCerts: (number))
    * serialize the data returned by our apex functions to be displayed by our chart
    * returns (string)
+* async loadCertsData(certType: (string), cohortName: (string))
+  * load the data for a specific certification given a cohort's name
+  * returns (array)
 # Niche Details
+* The cohortId's setter method is used to rerender the pie chart whenever the id is updated, this was to handle updates to the cohortId from the top level
 # Known Bugs
