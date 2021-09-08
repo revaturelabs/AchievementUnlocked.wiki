@@ -1,5 +1,5 @@
 # Overview
-
+The controller for the cohortView, stagingView, and searchFilter.
 # Functions
 * getCohorts: Returns all cohorts. Deprecated in favor of getFilteredCohorts.
 * getFilteredCohorts: Returns cohorts dependent on the filter parameter. The filter parameter should be 'all', 'active', or 'inactive'. A cohort is active if the current date falls between the cohorts start and end dates inclusive.
