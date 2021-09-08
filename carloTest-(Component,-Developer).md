@@ -118,5 +118,5 @@ This class contains a number of methods that grab data from the Salesforce datab
 The renderedCallback function runs multiple times, potentially causing radarChart() to run multiple times and create multiple charts. This is the purpose behind the loadedRadar attribute, as it prevents the function from loading more than one radar chart. Messing with this attribute could fundamentally mess with the component's core functionality.
 
 # Known Bugs
-- If any part of the data is invalid (say, for instance, no one in the selected cohort has taken the specified exam), the radar chart will no longer show any numbers. Instead, each of the percentage markers would be replaced with a Not a Number (NaN).
+- If any part of the data is invalid (say, for instance, no one in the selected cohort has taken the specified exam), the radar chart will no longer show any numbers. Instead, each of the percentage markers would be replaced with a Not a Number (NaN). Additionally, some of the data points will load, but the rest will not. The blob shape will not render, either.
 - When showAverage is false, the data point dots on the radar chart are pink. They are supposed to be the same cyan color as the data blob itself, but instead they render as pink.
