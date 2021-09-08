@@ -1,9 +1,8 @@
 # Overview
-
+This component is a modal where associates can log their attempts by inputting different section scores based on the certification they are currently looking at in the certifications page in the experience site.
 # Lifecycle Functions
-
+* ConnectedCallback - Determines what the current certification is and changes the form fields based on the certification.
 # Functions
-
 # Niche Details
 
 # Known Bugs
