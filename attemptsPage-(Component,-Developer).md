@@ -18,10 +18,13 @@ Filtering by cert type and/or attempt type is available via two comboboxes and a
 `attemptFilterType` = the selection attempt type the user wishes to filter by (Practice, Certification, or Both). 
 
 # Lifecycle Functions
+TO-DO
 
 # Functions
-
+To-Do
 
 # Niche Details
+TO-DO
 
 # Known Bugs
+TO-DO
