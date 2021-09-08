@@ -4,10 +4,10 @@ Renders a set of input fields to filter the data by cohort or by certification, 
 
 There are four possible settings for the filters. I will use (cohort, certification) notation to specify them
 
-(no cohort, no certification): generates a pie chart for all associates for all certifications
-(cohort, no certification): generates a pie chart for all certifications in a specific cohort
-(no cohort, certification): generates a pie chart for all associates for a specific certification
-(cohort, certification): generates a chart for a specific cohort with a specific certification
+* (no cohort, no certification): generates a pie chart for all associates for all certifications
+* (cohort, no certification): generates a pie chart for all certifications in a specific cohort
+* (no cohort, certification): generates a pie chart for all associates for a specific certification
+* (cohort, certification): generates a chart for a specific cohort with a specific certification
 
 # Attributes
 
