@@ -12,7 +12,7 @@ Displays a paginated list of associates within a lightning data table.
 * @track selectionList: 
 * @wire associates: The list of associates to be displayed. 
 # Functions
-* showCohort: Sends an event to a parent component with the cohort id of a cohort selected in the data table.
+
 # Niche Details
 
 # Known Bugs
