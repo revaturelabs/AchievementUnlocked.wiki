@@ -4,11 +4,17 @@ Filtering by cert type and/or attempt type is available via two comboboxes and a
 
 # Attributes
 `@track attempts[]` --> a list of the associates attempts. this is responsive and changes the datatable when filtered.
+
 `@track currentAttempt` --> a specific attempt chosen by the user. the information of this attempt will display in a modal.
+
 `const columns[]` --> specifies the columns to be used in the past attempts datatable.
+
 `initialData[]` --> temporary variable for storing the unfiltered list of attempts.
+
 `showModal` --> boolean variable for determining the visibility of an exam results modal.
+
 `certFilterType` --> the selected certification the user wishes to filter by (ADM, PD1, ..., or All).
+
 `attemptFilterType` --> the selection attempt type the user wishes to filter by (Practice, Certification, or Both). 
 
 # Lifecycle Functions
