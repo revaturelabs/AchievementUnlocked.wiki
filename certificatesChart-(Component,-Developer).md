@@ -40,7 +40,7 @@ There are four possible settings for the filters. I will use (cohort, certificat
 * async changeCohort(event: (event))
   * onchange handler for changing our cohort
 *  serializeData(numberWithCerts: (number), numberWithoutCerts: (number))
->   * serialize the data returned by our apex functions to be displayed by our chart
->   * returns (string)
+   * serialize the data returned by our apex functions to be displayed by our chart
+   * returns (string)
 # Niche Details
 # Known Bugs
