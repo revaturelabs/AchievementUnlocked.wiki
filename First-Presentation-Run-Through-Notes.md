@@ -36,6 +36,7 @@
    * Cohort view needs name and specific filters
    * Searching cohorts needs to be more specific
    * Expiration Date automatically made a year from the date it was registered
+   * Have a sound and congratulations pop up when you successfully complete a certification
 
 ## QA Strategy
 * Dominic routes the questions to the specific people who worked on them
