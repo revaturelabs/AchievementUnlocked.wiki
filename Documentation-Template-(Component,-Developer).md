@@ -1,5 +1,5 @@
 # Overview
-    ## Model Schema/ ERD
+## Model Schema/ ERD
       * Although the schema works, it is advised to restructure the models to include an Assignment object. Then link the voucher and attempt object to the assignment object. This would make operations throughout the project run more smoothly.
 # Attributes
 
