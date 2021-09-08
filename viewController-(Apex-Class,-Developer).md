@@ -13,6 +13,6 @@ The controller for the cohortView, stagingView, and searchFilter.
 * getAssociateCount: Counts the total number of associates with the given criteria. Mostly used for pagination.
 
 # Niche Details
-* Filter inner class
+* Filter inner class: Used to hold the filters sent in by the client side javascript. searchKey filters by a last name. statuses filters by associates' statuses. certs filters by associates' earned certifications.
 
 # Known Bugs
