@@ -6,13 +6,21 @@ There are text formula variables `AssignmentEmailBody`, and `AssignmentEmailSubj
 
 `ReminderSubject` and `ReminderEmailBody` respectively store the subject and body information of an associate's upcoming exam. By referencing the `$Record` global variable, the voucher's certification and attempt types can be retrieved from the org.
 
+The text formula variables for `UpdateEmailHeader` and `UpdateRequestBody` look up the associate's information through the voucher object, and store data in text format in order to reminder the associate to update the results of their recent exam on the Achievement Unlocked experience site.
+
+Example:
+
+`TEXT({!$Record.Certification_Type__c})` retrieves the certification type of a particular voucher by referencing the a global variable, and converts the resulting field to text.
+
 # Actions
-## Assignment_Email
-This action is for notifying an associate when a voucher is assigned to them.
+`Assignment_Email`<br/>
+This action sends an email notification to an associate when a voucher is assigned to them. The "Send Email" core action takes the associate's email address through this input value: `{!$Record.Associate__r.Email__c}`.
 
-## ReminderEmailSubject
+`ReminderEmailSubject`<br/>
+To remind the user when an exam attempt is approaching, this action will fire and notify the associate with via "Send Email" and includes the body, subject, and email input values specifying the information stored in the relevant resources.
 
-## Update_Request_Email
+`Update_Request_Email`</br>
+When an exam attempt has taken place, the associate will be reminded to update the results of their exam as well as the individual topics in the experience site. Similar to the other actions in this flow, the input values depend on the email subject, body, and the associate's email address.
 
 # Scheduled Paths
 TO-DO
