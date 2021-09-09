@@ -68,4 +68,4 @@ Welcome to the Team Vanquish-Sinister Six "Achievement Unlocked" wiki!<br/>
 [attemptsPage (Component, End User)](https://github.com/revaturelabs/AchievementUnlocked/wiki/attemptsPage-(Component,-End-User))<br/>
 [homepage (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/homepage-(Component,-Developer))<br/>
 [navigationBar (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/navigationBar-(Component-Developer))</br>
-[ExperienceSiteApp (component,Developer)] (https://github.com/revaturelabs/AchievementUnlocked/wiki/ExperienceSiteApp-(Component,-Developer))</br>
+[ExperienceSiteApp (component,Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/ExperienceSiteApp-(Component,-Developer))</br>
