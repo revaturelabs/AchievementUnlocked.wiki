@@ -1,0 +1,18 @@
+# Attempt__c Overview
+**Achievement Unlocked** currently tracks 6 different Salesforce certifications recognized by Revature, each with its own pre-determined set of topics and score weights. Some topics also may appear on multiple types of certification exams. In order to meet these requirements, record types and corresponding page layouts were created on the Attempt custom object through declarative customization in Salesforce to encapsulate the information relevant to each certification.
+
+The Base Package for the application includes the necessary record types and page layouts based on [the certifications and topics outlined here.](https://github.com/revaturelabs/AchievementUnlocked/wiki/Certifications-&-Topics)
+
+Each record type pertains to an individual type of certification. The fields on a record type for storing an attempt's topic scores are of date type `Percent(3, 2)` where 3 is the length in digits and 2 is the number of decimal places.
+
+Due to some topics appearing on more than 1 certification exam, the page layouts differ in their _Results_ sections. However, all page layouts include an _Information_ section which display the following fields:
+
+* Voucher (required)
+* Attempt Number
+* Passed
+* Practice Score
+* Approx. Weighted Score
+* Date
+* textDate
+
+Lastly, the _System Information_ section provides system fields such as "Created By" and "Last Modified By", standard to page layouts in Salesforce.
