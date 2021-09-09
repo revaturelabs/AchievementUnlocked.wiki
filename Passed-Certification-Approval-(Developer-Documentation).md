@@ -9,4 +9,4 @@ Final Approval Actions:
 - "Passed" checkbox field in the attempt object left checked and record saved. 
 
 Final Rejection Actions: 
--"Passed" checkbox field in the attempt object is unchecked and record saved. 
+- "Passed" checkbox field in the attempt object is unchecked and record saved. 
