@@ -51,3 +51,4 @@ Welcome to the Team Vanquish-Sinister Six "Achievement Unlocked" wiki!<br/>
 [CertificatesChartController (Apex)](https://github.com/revaturelabs/AchievementUnlocked/wiki/CertificatesChartController-(Apex))<br/>
 
 ### ExperienceSite
+[attemptInputModal (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/AttemptsInputModal-Component,-Developer) <br/>
