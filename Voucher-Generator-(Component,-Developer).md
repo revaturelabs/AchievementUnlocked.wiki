@@ -7,7 +7,7 @@ record creation is limited by voucher DML limits, 10000 in theory.
 ![voucher img](/revaturelabs/AchievementUnlocked/blob/main/images/wiki-images/Screenshot_51.png)
 
 # Lifecycle Functions
-see PROPOSED VOUCHER EXTENSION for more details on proposed future iterations
+see [Proposed Future Extensions](/revaturelabs/AchievementUnlocked/wiki/Design-Document#Proposed-Future-Extensions)  for more details on proposed future iterations
 
 # Functions
 Creating vouchers ready to be assigned by the cohort view's 'assignment bar' component, or directly using the associate view.
