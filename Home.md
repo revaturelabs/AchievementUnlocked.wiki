@@ -45,4 +45,5 @@ Welcome to the Team Vanquish-Sinister Six "Achievement Unlocked" wiki!<br/>
 [carloTest (Component, End User)](https://github.com/revaturelabs/AchievementUnlocked/wiki/carloTest-(Component,-End-User)) <br/>
 [certificatesChart (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/certificatesChart-(Component,-Developer))<br/>
 [certificatesChart (Component, End User)](https://github.com/revaturelabs/AchievementUnlocked/wiki/certificatesChart-(Component,-End-User))<br/>
-
+[pieChart (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/pieChart-(Component,-Developer))<br/>
+[pieChart (Component, End User)](https://github.com/revaturelabs/AchievementUnlocked/wiki/pieChart-(Component,-End-User))<br/>
