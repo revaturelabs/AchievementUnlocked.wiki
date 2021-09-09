@@ -1,6 +1,6 @@
 # Overview
 
-This class contains a number of methods that grab data from the Salesforce database.
+This class contains a number of methods that grab data from the Salesforce database. It's referenced by the carloTest component to get the different exam types from the Voucher__c custom object, as well as the average cohort data for a given exam type.
 
 # Methods
 
