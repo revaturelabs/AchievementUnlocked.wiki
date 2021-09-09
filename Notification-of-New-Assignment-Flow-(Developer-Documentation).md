@@ -13,17 +13,35 @@ Example:
 `TEXT({!$Record.Certification_Type__c})` retrieves the certification type of a particular voucher by referencing the a global variable, and converts the resulting field to text.
 
 # Actions
-`Assignment_Email`<br/>
+### Assignment Email
+API Name: `Assignment_Email`<br/>
 This action sends an email notification to an associate when a voucher is assigned to them. The "Send Email" core action takes the associate's email address through this input value: `{!$Record.Associate__r.Email__c}`.
 
-`ReminderEmailSubject`<br/>
+### ReminderEmailSubject
+API Name: `ReminderEmailSubject`<br/>
 To remind the user when an exam attempt is approaching, this action will fire and notify the associate with via "Send Email" and includes the body, subject, and email input values specifying the information stored in the relevant resources.
 
-`Update_Request_Email`</br>
+### Update Request Email
+API Name: `Update_Request_Email`</br>
 When an exam attempt has taken place, the associate will be reminded to update the results of their exam as well as the individual topics in the experience site. Similar to the other actions in this flow, the input values depend on the email subject, body, and the associate's email address.
 
 # Scheduled Paths
-TO-DO
+
+### Run Immediately
+Action: `Assignment_Email`<br/>
+When a record is created, and the condition requirements are met, the flow executes this path right away.
+
+### Upcoming warning
+API Name: `Upcoming_warning`<br/>
+Action: `ReminderEmailSubject` <br/>
+Time Source: `Voucher__c: Due Date`<br/>
+Offset Options: `1 Day Before`<br/>
+
+### Update Score
+API Name: `Update_Score`<br/>
+Action: `Update_Request_Email`<br/>
+Time Source: `Voucher__c: Due Date`<br/>
+Offset Options: `1 Day After`<br/>
 
 # Known Bugs
 TO-DO
