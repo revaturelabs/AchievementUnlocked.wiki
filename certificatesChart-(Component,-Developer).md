@@ -15,6 +15,61 @@ There are four possible settings for the filters. I will use (cohort, certificat
   * id of a specific cohort to filter by
   * defaults to "" (empty string)
 
+# State Variables
+
+* _cohortId: (string)
+  * the id of the cohort to filter by
+  * defaults to "" (empty string)
+* chartData: (string)
+  * JSON.stringified array of chart data to be displayed
+  * defaults to "[]"
+* cachedChartData: (object)
+  * an object that stores the cached chart data
+* label: (string)
+  * the name of the label key for the chart data item objects
+  * defaults to "label"
+* value: (string)
+  * the name of the value key for the chart data item objects
+  * defaults to "total"
+* title: (string)
+  * the title of the chart
+  * defaults to "Certificates"
+* height: (number)
+  * the height of the chart in px
+  * defaults to 300
+* width: (number)
+  * the width of the chart in px
+  * defaults to 300
+* colorPalette: (object)
+  * map of color names to their color code
+  * defaults to { "Eton Blue": "#8CC7A1", "Chinese Violet": "#816E94" }
+* colors: (string)
+  * JSON.stringified array of colors for the pie chart
+  * defaults to colors in the color palette
+* certTypes: (array)
+  * array of certificate type objects for the certificates type combobox
+  * defaults to this.toComboboxOptions([defaultCertValue])
+* selectedCert: (string)
+  * the cert currently selected by the comobobox
+  * defaults to defaultCertValue
+* certLabel: (string)
+  * the label for the certificates combobox
+  * defaults to "Select certification"
+* cohorts: (array)
+  * deprecated
+  * array of cohorts for a cohorts list combobox
+  * defaults to this.toComboboxOptions([defaultCohortValue]);
+* cohortLabel: (string)
+  * deprecated
+  * the label for the cohort combobox
+  * defaults to "Select cohort"
+* selectedCohort: (string)
+  * the name of the currently selected cohort
+  * defaults to defaultCohortValue
+* required: (boolean)
+  * whether the lightning-input-field is required
+  * defaults to false
+
 # Lifecycle Functions
 * connectedCallback()
   * if a cohort-id was provided then a graph is rendered for a specific cohort and all certifications
