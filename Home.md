@@ -31,6 +31,7 @@ Welcome to the Team Vanquish-Sinister Six "Achievement Unlocked" wiki!<br/>
 [Associate List (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/associateList-(Component,-Developer))<br/>
 [Attempt List (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/attemptList-(Component,-Developer))<br/>
 [Base View (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/baseView-(Component,-Developer))<br/>
+[Base View (Component, End User)](https://github.com/revaturelabs/AchievementUnlocked/wiki/Base-View-(Component,-End-User))<br/>
 [Certification List (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/certificationList-(Component,-Developer))<br/>
 [Cohort List (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/cohortList-(Component,-Developer))<br/>
 [Cohort View (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/cohortView-(-Component,-Developer))<br/>
