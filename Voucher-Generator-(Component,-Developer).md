@@ -15,5 +15,4 @@ Creating vouchers ready to be assigned by the cohort view's 'assignment bar' com
 # Niche Details
 Utilizes the newVouchers method on the VoucherAssignment class to perform assignments
 method signature: @AuraEnabled(cacheable=false) public static String newVouchers(String voucherType, Date expDate, String voucherCodes)
-
-# Known Bugs
+Method returns a string which pops up in a modal to display the results of creating new vouchers, either success or failure
