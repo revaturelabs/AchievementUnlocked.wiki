@@ -22,7 +22,7 @@ There are four possible settings for the filters. I will use (cohort, certificat
   * defaults to "" (empty string)
 * chartData: (string)
   * JSON.stringified array of chart data to be displayed
-  * defaults to "[]"
+  * defaults to "[ ]"
 * cachedChartData: (object)
   * an object that stores the cached chart data
 * label: (string)
