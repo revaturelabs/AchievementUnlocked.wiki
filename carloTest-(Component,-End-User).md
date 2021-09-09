@@ -9,7 +9,7 @@ To the right of that input field is the exam type selector. There, you can brows
 Right below the exam type selector, you'll find a checkbox. Clicking it will add another set of data to the radar chart -- another blob showing the average scores on that exam across all cohorts. You can click the checkbox to toggle this view on and off.
 
 # Details
-The data blobs on the chart feature large data points on each of the axes. Hovering your mouse over one of the points will display the exact numerical percentage at the center of the chart
+The data blobs on the chart feature large data points on each of the axes. Hovering your mouse over one of the points will display the exact numerical percentage at the center of the chart.
 
 # Known Bugs
 Selecting incomplete data (such as if no one in a cohort has taken a certain exam) will cause the percentage values on the chart to default to "NaN%," rather than sticking to the numerical percentage scale.
