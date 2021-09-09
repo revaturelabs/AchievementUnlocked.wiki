@@ -28,6 +28,7 @@ Welcome to the Team Vanquish-Sinister Six "Achievement Unlocked" wiki!<br/>
 
 ### Backend
 [Notification of New Assignment Flow (Developer Documentation)](https://github.com/revaturelabs/AchievementUnlocked/wiki/Notification-of-New-Assignment-Flow-(Developer-Documentation))<br/>
+[Passed Certification Approval (Developer Documentation)](https://github.com/revaturelabs/AchievementUnlocked/wiki/Passed-Certification-Approval-(Developer-Documentation))<br/>
 
 ### lwcInternal
 #### Developer Docs
