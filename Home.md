@@ -63,9 +63,11 @@ Welcome to the Team Vanquish-Sinister Six "Achievement Unlocked" wiki!<br/>
 
 ### ExperienceSite
 [Experience Site Documentation Overview](https://github.com/revaturelabs/AchievementUnlocked/wiki/Experience-Site-Documentation-Overview) <br/>
+#### Developer Docs
 [attemptInputModal (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/AttemptsInputModal-Component,-Developer) <br/>
 [attemptsPage (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/attemptsPage-(Component,-Developer))<br/>
-[attemptsPage (Component, End User)](https://github.com/revaturelabs/AchievementUnlocked/wiki/attemptsPage-(Component,-End-User))<br/>
 [homepage (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/homepage-(Component,-Developer))<br/>
 [navigationBar (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/navigationBar-(Component-Developer))<br/>
 [ExperienceSiteApp (component,Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/ExperienceSiteApp-(Component,-Developer))<br/>
+#### End User Docs
+[attemptsPage (Component, End User)](https://github.com/revaturelabs/AchievementUnlocked/wiki/attemptsPage-(Component,-End-User))<br/>
