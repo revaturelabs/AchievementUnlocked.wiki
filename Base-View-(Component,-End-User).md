@@ -1,0 +1,5 @@
+# Overview
+Displays a list of all associates and shows their first name, last name, status(staging, selected, etc), and a button that, when clicked, will show more information. Additionally, the filter component is typically displayed with this, and allows the user to narrow down the list of associates.
+
+# Usage
+The top of the component has buttons that allow the user to navigate between pages of associates. Each page shows up to 10 associates. The table below has columns for the associates first name, last name, status(staging, selected, etc), and a button labeled "View". By default this is sorted by last name, but the top of the column can be clicked to have it sorted by that column instead. If the button is clicked, another set of tables will be shown detailing the associate's vouchers that they had been assigned, the attempts they had made for either practice tests or certification attempts, and a list of all of the certifications they have acquired.
