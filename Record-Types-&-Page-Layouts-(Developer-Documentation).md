@@ -1,4 +1,4 @@
-# Attempt__c Overview
+# Attempt__c
 **Achievement Unlocked** currently tracks 6 different Salesforce certifications recognized by Revature, each with its own pre-determined set of topics and score weights. Some topics also may appear on multiple types of certification exams. In order to meet these requirements, record types and corresponding page layouts were created on the Attempt custom object through declarative customization in Salesforce to encapsulate the information relevant to each certification.
 
 The Base Package for the application includes the necessary record types and page layouts based on [the certifications and topics outlined here.](https://github.com/revaturelabs/AchievementUnlocked/wiki/Certifications-&-Topics)
