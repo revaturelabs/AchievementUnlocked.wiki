@@ -7,12 +7,12 @@ Each record type pertains to an individual type of certification. The fields on 
 
 Due to some topics appearing on more than 1 certification exam, the page layouts differ in their _Results_ sections. However, all page layouts include an _Information_ section which display the following fields:
 
-* Voucher (required)
-* Attempt Number
-* Passed
-* Practice Score
-* Approx. Weighted Score
-* Date
-* textDate
+* Voucher (required): `Master-Detail relationship` to Voucher__c
+* Attempt Number: `Auto Number` (Display Format: Attempt-{000000})
+* Passed: `Checkbox`
+* Practice Score: `Percent(3, 2)`
+* Approx. Weighted Score: `Formula (Percent)`
+* Date: `Date`
+* textDate: `Formula (Text)`
 
 Lastly, the _System Information_ section provides system fields such as "Created By" and "Last Modified By", standard to page layouts in Salesforce.
