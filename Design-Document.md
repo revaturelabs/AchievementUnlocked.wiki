@@ -22,7 +22,21 @@
          * Sales Associate
          * Staging Manager
 
-## User Interface
+## Important Details
+* a complete list of categories by certification, necessary to calculate scores: [Certifications & Topics](/revaturelabs/AchievementUnlocked/wiki/Certifications-&-Topics)
+
+## Internal User Interface
+[Assignment Bar](/revaturelabs/AchievementUnlocked/wiki/Assignment-Bar-(Component,-Developer))
+[Associate List](/revaturelabs/AchievementUnlocked/wiki/associateList-(Component,-Developer))
+[Base View](/revaturelabs/AchievementUnlocked/wiki/baseView-(Component,-Developer))
+[Certificates Chart](/revaturelabs/AchievementUnlocked/wiki/certificatesChart-(Component,-Developer))
+[Cohort View](/revaturelabs/AchievementUnlocked/wiki/cohortView-(-Component,-Developer))
+[Pie Chart](/revaturelabs/AchievementUnlocked/wiki/pieChart-(Component,-Developer))
+[Staging View](/revaturelabs/AchievementUnlocked/wiki/Staging-View-(Component,-Developer))
+[View Controller](/revaturelabs/AchievementUnlocked/wiki/viewController-(Apex-Class,-Developer))
+[Certificates Chart Controller](/revaturelabs/AchievementUnlocked/wiki/CertificatesChartController-(Apex))
+[Voucher Generator](/revaturelabs/AchievementUnlocked/wiki/Voucher-Generator-(Component,-Developer))
+
 * Data visualization
 	* Utilizing the D3 Chart Library
 	* displays charts based on pass/fail/release over time (month/year/all) and other factors
