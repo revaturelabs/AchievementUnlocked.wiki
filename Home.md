@@ -23,9 +23,9 @@ Welcome to the Team Vanquish-Sinister Six "Achievement Unlocked" wiki!<br/>
 [Week 3 Standups](https://github.com/revaturelabs/AchievementUnlocked/wiki/Week-3-Notes)<br/>
 [D3 Team Standups](https://github.com/revaturelabs/AchievementUnlocked/wiki/D3-Team-Standup)<br/>
 <br/>
-
-## **Documentation**
 [Recommendations for Future Iterations](https://github.com/revaturelabs/AchievementUnlocked/wiki/Recommendations-For-Future-Iterations)<br/>
+## **Documentation**
+
 ### Backend
 [Notification of New Assignment Flow (Developer Documentation)](https://github.com/revaturelabs/AchievementUnlocked/wiki/Notification-of-New-Assignment-Flow-(Developer-Documentation))<br/>
 
