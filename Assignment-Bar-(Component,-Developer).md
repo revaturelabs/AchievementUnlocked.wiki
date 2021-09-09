@@ -4,7 +4,7 @@ if there aren't enough vouchers it returns a list of the users who did not recei
 if there are less than fifty vouchers remaining it warns the user: "WARNING ONLY {number} {voucher type} VOUCHERS REMAINING"
 
 # Attributes
-[assign image](/revaturelabs/AchievementUnlocked/blob/main/images/wiki-images/assign.png)
+![assign image](/revaturelabs/AchievementUnlocked/blob/main/images/wiki-images/assign.png)
 
 # Lifecycle Functions
 see FUTURE PROPOSED EXTENSIONS for information on proposed changes
