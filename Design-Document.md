@@ -115,7 +115,7 @@
 		* Associates should be able to review their own exam scores only both overall and by category
 			* proposal: a study order can be generated simply by sorting the categories by least to greatest
 
-### Proposed Future Extensions
+## Proposed Future Extensions
 #### Refactoring Vouchers
 * unused vouchers should be stored in a 'voucherSet' object, consisting of a type picklist, a dueDate date field, and a large text field to store the newline separated values
   * auto number - voucherSet-{00000}
