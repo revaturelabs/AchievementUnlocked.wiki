@@ -49,9 +49,6 @@ Welcome to the Team Vanquish-Sinister Six "Achievement Unlocked" wiki!<br/>
 
 ### D3 Data Visualization
 
-#### Visual Sample
-carloTest (Component) [ [Developer](https://github.com/revaturelabs/AchievementUnlocked/wiki/carloTest-(Component,-Developer)) || [End User](https://github.com/revaturelabs/AchievementUnlocked/wiki/carloTest-(Component,-End-User)) ]
-
 #### Developer Docs
 [carloTest (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/carloTest-(Component,-Developer)) <br/>
 [certificatesChart (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/certificatesChart-(Component,-Developer))<br/>
