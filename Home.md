@@ -34,7 +34,7 @@ Welcome to the Team Vanquish-Sinister Six "Achievement Unlocked" wiki!<br/>
 [Cohort View (Component, End User)](https://github.com/revaturelabs/AchievementUnlocked/wiki/cohortView-(Component,-End-User))<br/>
 [Associate Filter (Component, End User)](https://github.com/revaturelabs/AchievementUnlocked/wiki/Filter(Component,EndUser))<br/>
 [Staging View (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/Staging-View-(Component,-Developer))<br/>
-[View Controller (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/viewController-(Apex-Class,-Developer))<br/>
+[View Controller (Apex, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/viewController-(Apex-Class,-Developer))<br/>
 [Voucher Generator (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/Voucher-Generator-(Component,-Developer))
 
 
