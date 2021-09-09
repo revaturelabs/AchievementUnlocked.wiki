@@ -49,6 +49,8 @@ Welcome to the Team Vanquish-Sinister Six "Achievement Unlocked" wiki!<br/>
 [pieChart (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/pieChart-(Component,-Developer))<br/>
 [pieChart (Component, End User)](https://github.com/revaturelabs/AchievementUnlocked/wiki/pieChart-(Component,-End-User))<br/>
 [CertificatesChartController (Apex)](https://github.com/revaturelabs/AchievementUnlocked/wiki/CertificatesChartController-(Apex))<br/>
+[cohortBarGraphIndex(Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/cohortBarGraphIndex(Component,-Developer))<br/>
+[cohortBarGraphIndex(Component, End User)](https://github.com/revaturelabs/AchievementUnlocked/wiki/cohortBarGraphIndex(component,-EndUser))<br/>
 
 ### ExperienceSite
 [attemptInputModal (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/AttemptsInputModal-Component,-Developer) <br/>
