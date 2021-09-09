@@ -18,7 +18,7 @@ Filtering by cert type and/or attempt type is available via two comboboxes and a
 `attemptFilterType` --> The selected attempt type the user wishes to filter by (Practice, Certification, or Both). 
 
 # Lifecycle Functions
-TO-DO
+`constructor()` --> Upon instantiation of the component, a single query to the Salesforce database will retrieve all of an associate's attempts. By filtering the results, no further queries to the database are needed. Future implementations may wish to leverage other Lightning Web Component lifecycle hooks.
 
 # Functions
 `certOptions()` --> Retrieves selected value from cert filter combobox. Defaults to "All".
