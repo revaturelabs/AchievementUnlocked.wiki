@@ -2,6 +2,10 @@
 
 # Lifecycle Functions
 
+# Attributes
+
+# State Variables
+
 # Functions
 
 # Niche Details
