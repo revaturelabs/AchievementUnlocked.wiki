@@ -54,6 +54,7 @@ Welcome to the Team Vanquish-Sinister Six "Achievement Unlocked" wiki!<br/>
 
 #### Developer Docs
 [carloTest (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/carloTest-(Component,-Developer)) <br/>
+[dataGrabber (Apex)](https://github.com/revaturelabs/AchievementUnlocked/wiki/dataGrabber-(Apex-class))
 [certificatesChart (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/certificatesChart-(Component,-Developer))<br/>
 [pieChart (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/pieChart-(Component,-Developer))<br/>
 [CertificatesChartController (Apex)](https://github.com/revaturelabs/AchievementUnlocked/wiki/CertificatesChartController-(Apex))<br/>
