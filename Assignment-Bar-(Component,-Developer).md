@@ -12,9 +12,18 @@ see FUTURE PROPOSED EXTENSIONS for information on proposed changes
 # Functions
 receives a message using the lightning message service containing a list of all associates selected from the [Associate List Component](/revaturelabs/AchievementUnlocked/wiki/associateList-(Component,-Developer))
 
+# Apex Methods - VoucherAssignment.apxc
+* String Assign(List<Associate__c> associateIds, String voucherType, String certType, Date dueDate)
+takes in the list of selected associates from the associateList, the type of voucher, the certification type, and the due date, assigns as many available vouchers as it can, returns a string containing the result, names of associates who were not assigned, and the number of remaining vouchers if the number falls below 50
 
-# Niche Details
-TO-DO
+* String newVouchers(String voucherType, Date expDate, String voucherCodes)
+takes in the voucher type, the expiration date, and the list of voucher codes, splits the codes by newlines into a list and creates new vouchers from that list using the voucherType and expiration date.
+returns a string that identifies if the vouchers were created successfully and an error message if it does not
 
-# Known Bugs
-TO-DO
+
+
+
+
+
+
+
