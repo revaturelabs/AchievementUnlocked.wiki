@@ -25,7 +25,7 @@ There are four possible settings for the filters. I will use (cohort, certificat
   * returns the current cohort id, saved in the private variable this._cohortId
   * returns (string)
 * @api get cohortId()
-  * sets the current cohort id, then rerenders the chart
+  * sets the current cohort id (i.e. this._cohortId), then rerenders the chart
 * toComboboxOptions(listOfStrings: (string))
   * converts a list of strings into values that can be used in a combobox
   * returns (array)
