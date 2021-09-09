@@ -68,3 +68,40 @@ Worked on PD1, will work on documentation for the filter today
 
 ### Jerry
 Build a mock data generator, data doesn't want to show properly, will work on documentation, and has panels today
+
+# 9-9-21
+## Internal
+### Blake
+Did documentation and practiced, organized the internal team's documentation.
+
+### Jerry
+Went over documentation, created doc pages, worked on future addition proposals, drank coffee.
+
+### Rafael
+Worked on documentation, added new pages for docs, worked on PD1
+
+### Greg
+Worked on documentation, presentation, worked on slides.
+
+## Experience
+### Milan
+Did some documentation, practiced for presentation. has randstadt interview at 11.
+
+### Evan
+Documented code on attempts page, working on finishing the end user stuff today, taking notes for presentation.
+
+### Nouh
+Practiced for presentation, plans to work on documentation, has randstadt interview at 11.
+
+## D3
+### Zack
+Practiced for the presentation, and worked on documentation.
+
+### Carlo
+Practiced for presentation, worked on radar chart, documentation for components.
+
+### Jacob
+Prepped for presentation, worked on documentation. Plans to finish documentation today.
+
+## Dom
+Worked on slides, documentation, prepped for presentation, created a lot of mock data.
