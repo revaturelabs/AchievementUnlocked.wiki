@@ -7,7 +7,7 @@ if there are less than fifty vouchers remaining it warns the user: "WARNING ONLY
 ![assign image](/revaturelabs/AchievementUnlocked/blob/main/images/wiki-images/assign.png)
 
 # Lifecycle Functions
-see FUTURE PROPOSED EXTENSIONS for information on proposed changes
+see [Proposed Future Extensions](/revaturelabs/AchievementUnlocked/wiki/Design-Document#Proposed-Future-Extensions) for information on proposed changes
 
 # Functions
 receives a message using the lightning message service containing a list of all associates selected from the [Associate List Component](/revaturelabs/AchievementUnlocked/wiki/associateList-(Component,-Developer))
