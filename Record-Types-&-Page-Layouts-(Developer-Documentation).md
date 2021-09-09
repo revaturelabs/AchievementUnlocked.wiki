@@ -11,7 +11,7 @@ Due to some topics appearing on more than 1 certification exam, the page layouts
 * Attempt Number: `Auto Number` (Display Format: Attempt-{000000})
 * Passed: `Checkbox`
 * Practice Score: `Percent(3, 2)`
-* Approx. Weighted Score: `Formula (Percent)` uses the `CASE()` function to calculate a weighted exam score by multiplying the topic score by its decimal weight and summing the total. By design, a topic that is not relevant to a particular score will be zero if blank, and therefore not included in the total score for that exam.
+* Approx. Weighted Score: `Formula (Percent)` uses the `CASE()` function to calculate a weighted exam score by multiplying each topic score by its decimal weight, and then summing these results. By design, a topic that is not relevant to a particular score will be zero if blank, and therefore not included in the total score for that exam.
 * Date: `Date`
 * textDate: `Formula (Text)`
 
