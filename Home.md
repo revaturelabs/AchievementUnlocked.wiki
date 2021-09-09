@@ -44,14 +44,16 @@ Welcome to the Team Vanquish-Sinister Six "Achievement Unlocked" wiki!<br/>
 [Voucher List (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/voucherList-(Component,-Developer))<br/>
 
 ### D3 Data Visualization
+#### Developer Docs
 [carloTest (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/carloTest-(Component,-Developer)) <br/>
-[carloTest (Component, End User)](https://github.com/revaturelabs/AchievementUnlocked/wiki/carloTest-(Component,-End-User)) <br/>
 [certificatesChart (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/certificatesChart-(Component,-Developer))<br/>
-[certificatesChart (Component, End User)](https://github.com/revaturelabs/AchievementUnlocked/wiki/certificatesChart-(Component,-End-User))<br/>
 [pieChart (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/pieChart-(Component,-Developer))<br/>
-[pieChart (Component, End User)](https://github.com/revaturelabs/AchievementUnlocked/wiki/pieChart-(Component,-End-User))<br/>
 [CertificatesChartController (Apex)](https://github.com/revaturelabs/AchievementUnlocked/wiki/CertificatesChartController-(Apex))<br/>
 [cohortBarGraphIndex(Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/cohortBarGraphIndex(Component,-Developer))<br/>
+#### End User Docs
+[carloTest (Component, End User)](https://github.com/revaturelabs/AchievementUnlocked/wiki/carloTest-(Component,-End-User)) <br/>
+[certificatesChart (Component, End User)](https://github.com/revaturelabs/AchievementUnlocked/wiki/certificatesChart-(Component,-End-User))<br/>
+[pieChart (Component, End User)](https://github.com/revaturelabs/AchievementUnlocked/wiki/pieChart-(Component,-End-User))<br/>
 [cohortBarGraphIndex(Component, End User)](https://github.com/revaturelabs/AchievementUnlocked/wiki/cohortBarGraphIndex(component,-EndUser))<br/>
 
 ### ExperienceSite
