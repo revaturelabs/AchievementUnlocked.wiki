@@ -25,6 +25,8 @@ Welcome to the Team Vanquish-Sinister Six "Achievement Unlocked" wiki!<br/>
 <br/>
 
 ## **Documentation**
+### Backend
+[Notification of New Assignment Flow (Developer Documentation)](https://github.com/revaturelabs/AchievementUnlocked/wiki/Notification-of-New-Assignment-Flow-(Developer-Documentation))<br/>
 ### lwcInternal
 [Assignment Bar (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/Assignment-Bar-(Component,-Developer))<br/>
 [Associate Filter (Component, End User)](https://github.com/revaturelabs/AchievementUnlocked/wiki/Filter(Component,EndUser))<br/>
