@@ -52,3 +52,5 @@ Welcome to the Team Vanquish-Sinister Six "Achievement Unlocked" wiki!<br/>
 
 ### ExperienceSite
 [attemptInputModal (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/AttemptsInputModal-Component,-Developer) <br/>
+[attemptsPage (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/attemptsPage-(Component,-Developer))<br/>
+[attemptsPage (Component, End User)](https://github.com/revaturelabs/AchievementUnlocked/wiki/attemptsPage-(Component,-End-User))<br/>
