@@ -13,5 +13,7 @@ see PROPOSED VOUCHER EXTENSION for more details on proposed future iterations
 Creating vouchers ready to be assigned by the cohort view's 'assignment bar' component, or directly using the associate view.
 
 # Niche Details
+Utilizes the newVouchers method on the VoucherAssignment class to perform assignments
+method signature: @AuraEnabled(cacheable=false) public static String newVouchers(String voucherType, Date expDate, String voucherCodes)
 
 # Known Bugs
