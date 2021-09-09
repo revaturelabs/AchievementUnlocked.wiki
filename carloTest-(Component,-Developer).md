@@ -73,7 +73,7 @@ It takes in one parameter, _stringList,_ which is just the array of strings that
 This function changes showAverage to true if it's false, or vice-versa. This way, users can toggle on/off the average scores, which can show up on their radar chart if they wish to view them.
 
 ### changeData()
-This function will make an Apex call to a method called getScoresByCohort(), to determine the average scores in each category by cohort. Afterwards, it will update the cohortData attribute according to what it finds as a result of the Apex call. Once the cohortData attribute is updated, the radarChart() function will be called once again, to re-render the radar chart according to the data listed in cohortData.
+This function will make an Apex call to [an Apex class called dataGrabber.cls,](https://github.com/revaturelabs/AchievementUnlocked/wiki/dataGrabber-(Apex-class)) utilizing a method called getScoresByCohort() to determine the average scores in each category by cohort. Afterwards, it will update the cohortData attribute according to what it finds as a result of the Apex call. Once the cohortData attribute is updated, the radarChart() function will be called once again, to re-render the radar chart according to the data listed in cohortData.
 
 If the showAverage attribute is set to true, the function will run again, querying for a second set of data from the same method, but without limiting itself to one cohort. The other set of data will update another attribute, averageData, which will be added to the data array alongside cohortData. Once both arrays are in the data array, the radarChart function will run once more, keeping both cohortData and averageData in mind.
 
@@ -81,7 +81,7 @@ If the showAverage attribute is set to true, the function will run again, queryi
 This function is called every time the user inputs a cohort or exam type. It assigns the value of the two HTML input elements to the selectedCohort and selectedExam attributes, and then calls upon another function, changeData(), which will then rerender the radar chart according to this new data set.
 
 ### grabData()
-This function makes an Apex call to a method called getCerts(). It then calls upon the addOptions function to process the result of getCerts, adding them to the examTypes attribute.
+This function makes an Apex call to [dataGrabber.cls](https://github.com/revaturelabs/AchievementUnlocked/wiki/dataGrabber-(Apex-class)), invoking a function called getCerts(). It then calls upon the addOptions function to process the result of getCerts, adding them to the examTypes attribute.
 
 ### radarChart(id, data, options)
 This function creates a radar chart. It does so in several parts. First, it clears out any radar charts that have already been made, as the user only needs to see one at a time. Then, it creates the "base" of the radar chart -- a series of concentric circles. Then, it divides those circles according to the number of values in your dataset -- in this case, the number of sub-categories in an exam type. Then, it populates the chart by drawing dots, lines, and shapes to create a "blob" in the radar chart, depicting the different scores in each sub-category. Finally, it calls upon a nested function, wrap(), which takes any text elements (the names of the sub-categories), and adds line breaks if they are too long.
