@@ -12,7 +12,7 @@ In addition the associate can see the details of each attempt by clicking on the
 that displays the score percentage for each section related to that specific attempt based on certification type.
 
 # Niche Details
-TO-DO
+N/A
 
 # Known Bugs
-TO-DO
+N/A
