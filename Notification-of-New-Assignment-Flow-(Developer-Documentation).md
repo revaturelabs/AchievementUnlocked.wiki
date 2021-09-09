@@ -6,7 +6,7 @@ There are text formula variables `AssignmentEmailBody`, and `AssignmentEmailSubj
 
 `ReminderSubject` and `ReminderEmailBody` respectively store the subject and body information of an associate's upcoming exam. By referencing the `$Record` global variable, the voucher's certification and attempt types can be retrieved from the org.
 
-The text formula variables for `UpdateEmailHeader` and `UpdateRequestBody` look up the associate's information through the voucher object, and store data in text format in order to reminder the associate to update the results of their recent exam on the Achievement Unlocked experience site.
+The text formula variables for `UpdateEmailHeader` and `UpdateRequestBody` look up the associate's information through the voucher object, and store data in text format in order to reminder the associate to update the results of their recent exam on the **Achievement Unlocked** experience site.
 
 Example:
 
