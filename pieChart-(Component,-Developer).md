@@ -33,6 +33,19 @@ The pieChart component is used to generate an arbitrary pie chart, a legend, and
 * colors: (string) (optional)
   * a JSON.stringified array of colors to be used when rendering the chart
   * defaults to JSON.stringify(['green', 'red', 'gray', 'blue', 'brown', 'orange', 'yellow', 'purple'])
+# State Variables
+* _chartData: (string)
+  * JSON.stringified private variable that stores the data for the pie chart
+  * defaults to dummy data
+* hasError: (boolean)
+  * whether or not the component has an error
+  * defaults to false
+* errorMessage: (string)
+  * a string associated with any error generated
+  * defaults to "" (empty string)
+* d3Initialized: (boolean)
+  * whether or not D3 was able to be loaded by the loadScript function
+  * defaults to false
 
 # Lifecycle Functions
  * renderedCallback
