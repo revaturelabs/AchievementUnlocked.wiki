@@ -13,9 +13,9 @@ Filtering by cert type and/or attempt type is available via two comboboxes and a
 
 `showModal` --> Boolean variable for determining the visibility of an exam results modal.
 
-`certFilterType` --> The selected certification the user wishes to filter by (ADM, PD1, ..., or All).
+`certFilterType` --> The selected certification the user wishes to filter by (ADM, PD1, ..., or All). String data type.
 
-`attemptFilterType` --> The selected attempt type the user wishes to filter by (Practice, Certification, or Both). 
+`attemptFilterType` --> The selected attempt type the user wishes to filter by (Practice, Certification, or Both). String data type.
 
 # Lifecycle Functions
 `constructor()` --> Upon instantiation of the component, a single query to the Salesforce database will retrieve all of an associate's attempts. By filtering the results, no further queries to the database are needed. Future implementations may wish to leverage other Lightning Web Component lifecycle hooks.
