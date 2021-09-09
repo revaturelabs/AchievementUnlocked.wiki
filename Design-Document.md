@@ -115,5 +115,35 @@
 		* Associates should be able to review their own exam scores only both overall and by category
 			* proposal: a study order can be generated simply by sorting the categories by least to greatest
 
+### Proposed Future Extensions
+#### Refactoring Vouchers
+* unused vouchers should be stored in a 'voucherSet' object, consisting of a type picklist, a dueDate date field, and a large text field to store the newline separated values
+  * auto number - voucherSet-{00000}
+  * VoucherType - Picklist ('Practice', 'Certification')
+  * dueDate - Date
+  * VoucherCodes - long Text (32000)
+  * VoucherCount - Number (18,0)
+* when vouchers are assigned they should be removed from one or more of these voucherSet objects and turned into active vouchers assigned to an associate
+* a trigger should fire before a voucherSet is inserted or updated that counts the number of lines and sets it in VoucherCount
+* when the backend apex code turns voucher codes into voucher records it should remove it from the voucher set, the code should also assume that the voucher set might not have enough vouchers remaining and select enough voucherSets from the database to fill all requests
+* empty voucher sets should be deleted
+* when a certification voucher is marked as passed in the approval process the voucher, associated practice voucher, and all attempts should be deleted, the information should then be turned into comma separated values which can be parsed along side the non-passed certifications to show scores on the charts
+
+##### Pros:
+* Fewer records on the database, 10 cohorts with 30 associates get 4 vouchers which they can attempt up to 6 times = 8710 records, by eliminating unused and passed vouchers that number can be kept relatively low
+* vouchers can be more easily imported and exported as a single record can around ~1000 vouchers
+
+##### Cons:
+* tedious to code, grabbing the right number of voucher sets and removing them in order of the lowest number of codes to the highest, ensuring there are no more voucherSets before returning an error might take some time
+
+
+
+
+
+
+
+
+
+
 
 
