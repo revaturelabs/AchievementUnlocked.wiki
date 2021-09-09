@@ -49,6 +49,7 @@ Welcome to the Team Vanquish-Sinister Six "Achievement Unlocked" wiki!<br/>
 [Associate Filter (Component, End User)](https://github.com/revaturelabs/AchievementUnlocked/wiki/Filter(Component,EndUser))<br/>
 [Base View (Component, End User)](https://github.com/revaturelabs/AchievementUnlocked/wiki/Base-View-(Component,-End-User))<br/>
 [Cohort View (Component, End User)](https://github.com/revaturelabs/AchievementUnlocked/wiki/cohortView-(Component,-End-User))<br/>
+[Voucher Generator (Component, End User)](/revaturelabs/AchievementUnlocked/wiki/Voucher-Generator-(Component,-End-User))<br/>
 
 ### D3 Data Visualization
 
