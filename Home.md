@@ -25,6 +25,7 @@ Welcome to the Team Vanquish-Sinister Six "Achievement Unlocked" wiki!<br/>
 <br/>
 
 ## **Documentation**
+[Recommendations for Future Iterations](https://github.com/revaturelabs/AchievementUnlocked/wiki/Recommendations-For-Future-Iterations)<br/>
 ### Backend
 [Notification of New Assignment Flow (Developer Documentation)](https://github.com/revaturelabs/AchievementUnlocked/wiki/Notification-of-New-Assignment-Flow-(Developer-Documentation))<br/>
 
