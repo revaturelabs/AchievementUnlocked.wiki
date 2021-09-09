@@ -132,6 +132,7 @@
 ##### Pros:
 * Fewer records on the database, 10 cohorts with 30 associates get 4 vouchers which they can attempt up to 6 times = 8710 records, by eliminating unused and passed vouchers that number can be kept relatively low
 * vouchers can be more easily imported and exported as a single record can around ~1000 vouchers
+* the Voucher Generator can be replaced by a VoucherSet list view and page layout
 
 ##### Cons:
 * tedious to code, grabbing the right number of voucher sets and removing them in order of the lowest number of codes to the highest, ensuring there are no more voucherSets before returning an error might take some time
