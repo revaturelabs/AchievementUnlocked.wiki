@@ -1,8 +1,9 @@
 # Overview
-TO-DO
+This component features a datatable for the past attempts achieved by the associate. 
+This will allow the associate to view his/her cert history and track their scores.
+The table displays the certification type, attempt type, date and result.
 
 # Usage
-
 In the attempt page The dropdown menus for Certification and Attempt Type set the filter based on both filter types.
 Using the Filter button, the Past Attempts datatable will reflect the changes specified in the dropdown menus.
 The Certification menu will show every type of certification attempt, unless a specific certification is selected.
