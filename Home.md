@@ -40,7 +40,7 @@ Welcome to the Team Vanquish-Sinister Six "Achievement Unlocked" wiki!<br/>
 [Voucher Generator (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/Voucher-Generator-(Component,-Developer))<br/>
 [Voucher List (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/voucherList-(Component,-Developer))<br/>
 
-## D3 Data Visualization
+### D3 Data Visualization
 [carloTest (Component, Developer)](https://github.com/revaturelabs/AchievementUnlocked/wiki/carloTest-(Component,-Developer))
 [carloTest (Component, EndUser)](https://github.com/revaturelabs/AchievementUnlocked/wiki/carloTest-(Component,-End-User))
 
