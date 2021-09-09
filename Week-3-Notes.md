@@ -93,6 +93,9 @@ Documented code on attempts page, working on finishing the end user stuff today,
 ### Nouh
 Practiced for presentation, plans to work on documentation, has randstadt interview at 11.
 
+### Jawad
+Worked on documentation.
+
 ## D3
 ### Zack
 Practiced for the presentation, and worked on documentation.
