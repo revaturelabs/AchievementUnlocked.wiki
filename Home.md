@@ -22,9 +22,9 @@ Welcome to the Team Vanquish-Sinister Six "Achievement Unlocked" wiki!<br/>
 [Week 2 Standups](https://github.com/revaturelabs/AchievementUnlocked/wiki/Week-2-Standup-Notes)<br/>
 [Week 3 Standups](https://github.com/revaturelabs/AchievementUnlocked/wiki/Week-3-Notes)<br/>
 [D3 Team Standups](https://github.com/revaturelabs/AchievementUnlocked/wiki/D3-Team-Standup)<br/>
+[Retrospective](https://github.com/revaturelabs/AchievementUnlocked/wiki/Retrospective)<br/>
 <br/>
 [Recommendations for Future Iterations](https://github.com/revaturelabs/AchievementUnlocked/wiki/Recommendations-For-Future-Iterations)<br/>
-[Retrospective](https://github.com/revaturelabs/AchievementUnlocked/wiki/Retrospective)<br/>
 
 ## **Documentation**
 
