@@ -5,8 +5,8 @@
 * Everyone did a good job working with their teams.
 * Wants to improve the data model.
 * Could improve communication with team and expectations.
-* Glad to have had this experience.
 * Styling could be improved
+* Glad to have had this experience.
 
 ## D3
 ### Carlo
